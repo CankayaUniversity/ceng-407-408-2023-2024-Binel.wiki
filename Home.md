@@ -5,8 +5,8 @@ Welcome to the ceng-407-408-2023-2024-Binel wiki!
 
 # Team Members
   - [Fatih ÖNER](https://github.com/himfatihoner)
-  - [Emirhan KARAKAYA](#emirhan-karakaya)
-  - [Duygu DORAN](#duygu-doran)
+  - [Emirhan KARAKAYA](https://github.com/emkarsoft)
+  - [Duygu DORAN](https://github.com/duygudoran)
   - [Serkan ŞAHİNOĞLU](https://github.com/Serkanjim)
 
 # Contents
