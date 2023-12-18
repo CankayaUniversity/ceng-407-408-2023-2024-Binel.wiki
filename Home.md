@@ -16,5 +16,5 @@ Dr. Murat SARAN
   - [Fatih ÖNER](#fatih-öner)
   - [Emirhan KARAKAYA](#emirhan-karakaya)
   - [Duygu DORAN](#duygu-doran)
-  - [Serkan ŞAHİNOĞLU](#serkan-şahinoğlu)
+  - [Serkan ŞAHİNOĞLU](https://github.com/Serkanjim)
 - [Contents](#contents)
