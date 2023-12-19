@@ -1,54 +1,54 @@
-1. [Introduction](https://github.com/CankayaUniversity/ceng-407-408-2023-2024-Binel/wiki/_new#introduction)
+1. [Introduction](https://github.com/CankayaUniversity/ceng-407-408-2023-2024-Binel/wiki/Software-Requirement-Specification(SRS)#introduction)
 
-     1.1 [Purpose](https://github.com/CankayaUniversity/ceng-407-408-2023-2024-Binel/wiki/_new#purpose)
+     1.1 [Purpose](https://github.com/CankayaUniversity/ceng-407-408-2023-2024-Binel/wiki/Software-Requirement-Specification(SRS)#purpose)
 
-     1.2 [Scope](https://github.com/CankayaUniversity/ceng-407-408-2023-2024-Binel/wiki/_new#scope)
+     1.2 [Scope](https://github.com/CankayaUniversity/ceng-407-408-2023-2024-Binel/wiki/Software-Requirement-Specification(SRS)#scope)
 
-     1.3 [Document Conventions](https://github.com/CankayaUniversity/ceng-407-408-2023-2024-Binel/wiki/_new#document-conventions)
+     1.3 [Document Conventions](https://github.com/CankayaUniversity/ceng-407-408-2023-2024-Binel/wiki/Software-Requirement-Specification(SRS)#document-conventions)
 
-     1.4 [Glossary](https://github.com/CankayaUniversity/ceng-407-408-2023-2024-Binel/wiki/_new#glossary)
+     1.4 [Glossary](https://github.com/CankayaUniversity/ceng-407-408-2023-2024-Binel/wiki/Software-Requirement-Specification(SRS)#glossary)
 
-     1.5 [Intended Audience](https://github.com/CankayaUniversity/ceng-407-408-2023-2024-Binel/wiki/_new#intended-audience)
+     1.5 [Intended Audience](https://github.com/CankayaUniversity/ceng-407-408-2023-2024-Binel/wiki/Software-Requirement-Specification(SRS)#intended-audience)
 
-2. [Overall Description](https://github.com/CankayaUniversity/ceng-407-408-2023-2024-Binel/wiki/_new#Overall-Description)
+2. [Overall Description](https://github.com/CankayaUniversity/ceng-407-408-2023-2024-Binel/wiki/Software-Requirement-Specification(SRS)#Overall-Description)
 
-     2.1 [Product Perspective](https://github.com/CankayaUniversity/ceng-407-408-2023-2024-Binel/wiki/_new#Product-Perspective)
+     2.1 [Product Perspective](https://github.com/CankayaUniversity/ceng-407-408-2023-2024-Binel/wiki/Software-Requirement-Specification(SRS)#Product-Perspective)
 
-     2.2 [Product Features](https://github.com/CankayaUniversity/ceng-407-408-2023-2024-Binel/wiki/_new#Product-Features)
+     2.2 [Product Features](https://github.com/CankayaUniversity/ceng-407-408-2023-2024-Binel/wiki/Software-Requirement-Specification(SRS)#Product-Features)
 
-     2.3 [User Classes and Characteristics](https://github.com/CankayaUniversity/ceng-407-408-2023-2024-Binel/wiki/_new#purpose)
+     2.3 [User Classes and Characteristics](https://github.com/CankayaUniversity/ceng-407-408-2023-2024-Binel/wiki/Software-Requirement-Specification(SRS)#purpose)
 
-     2.4 [Operating Environments](https://github.com/CankayaUniversity/ceng-407-408-2023-2024-Binel/wiki/_new#Operating-Environments)
+     2.4 [Operating Environments](https://github.com/CankayaUniversity/ceng-407-408-2023-2024-Binel/wiki/Software-Requirement-Specification(SRS)#Operating-Environments)
 
-     2.5 [Design and Implementation Constraints](https://github.com/CankayaUniversity/ceng-407-408-2023-2024-Binel/wiki/_new#Design-and-Implementation-Constraints)
+     2.5 [Design and Implementation Constraints](https://github.com/CankayaUniversity/ceng-407-408-2023-2024-Binel/wiki/Software-Requirement-Specification(SRS)#Design-and-Implementation-Constraints)
 
-3. [Functional Requirements](https://github.com/CankayaUniversity/ceng-407-408-2023-2024-Binel/wiki/_new#functional-requirements)
+3. [Functional Requirements](https://github.com/CankayaUniversity/ceng-407-408-2023-2024-Binel/wiki/Software-Requirement-Specification(SRS)#functional-requirements)
 
-     3.1 [Description](https://github.com/CankayaUniversity/ceng-407-408-2023-2024-Binel/wiki/_new#description)
+     3.1 [Description](https://github.com/CankayaUniversity/ceng-407-408-2023-2024-Binel/wiki/Software-Requirement-Specification(SRS)#description)
 
-     3.1.1 [Inputs](https://github.com/CankayaUniversity/ceng-407-408-2023-2024-Binel/wiki/_new#inputs)
+     3.1.1 [Inputs](https://github.com/CankayaUniversity/ceng-407-408-2023-2024-Binel/wiki/Software-Requirement-Specification(SRS)#inputs)
 
-     3.1.2 [Outputs](https://github.com/CankayaUniversity/ceng-407-408-2023-2024-Binel/wiki/_new#outputs)
+     3.1.2 [Outputs](https://github.com/CankayaUniversity/ceng-407-408-2023-2024-Binel/wiki/Software-Requirement-Specification(SRS)#outputs)
 
-     3.1.3 [Dependencies](https://github.com/CankayaUniversity/ceng-407-408-2023-2024-Binel/wiki/_new#dependencies)
+     3.1.3 [Dependencies](https://github.com/CankayaUniversity/ceng-407-408-2023-2024-Binel/wiki/Software-Requirement-Specification(SRS)#dependencies)
 
-4. [Non-functional Requirements](https://github.com/CankayaUniversity/ceng-407-408-2023-2024-Binel/wiki/_new#non-functional-requirements)
+4. [Non-functional Requirements](https://github.com/CankayaUniversity/ceng-407-408-2023-2024-Binel/wiki/Software-Requirement-Specification(SRS)#non-functional-requirements)
 
-     4.1 [Performance Requirements](https://github.com/CankayaUniversity/ceng-407-408-2023-2024-Binel/wiki/_new#Performance-Requirements)
+     4.1 [Performance Requirements](https://github.com/CankayaUniversity/ceng-407-408-2023-2024-Binel/wiki/Software-Requirement-Specification(SRS)#Performance-Requirements)
 
-     4.2 [Security Requirements](https://github.com/CankayaUniversity/ceng-407-408-2023-2024-Binel/wiki/_new#Security-Requirements)
+     4.2 [Security Requirements](https://github.com/CankayaUniversity/ceng-407-408-2023-2024-Binel/wiki/Software-Requirement-Specification(SRS)#Security-Requirements)
 
-     4.3 [Usability Requirements](https://github.com/CankayaUniversity/ceng-407-408-2023-2024-Binel/wiki/_new#Usability-Requirements)
+     4.3 [Usability Requirements](https://github.com/CankayaUniversity/ceng-407-408-2023-2024-Binel/wiki/Software-Requirement-Specification(SRS)#Usability-Requirements)
 
-5. [System Models](https://github.com/CankayaUniversity/ceng-407-408-2023-2024-Binel/wiki/_new#System-Models)
+5. [System Models](https://github.com/CankayaUniversity/ceng-407-408-2023-2024-Binel/wiki/Software-Requirement-Specification(SRS)#System-Models)
 
-     5.1 [Use Case Diagrams](https://github.com/CankayaUniversity/ceng-407-408-2023-2024-Binel/wiki/_new#Use-Case-Diagrams)
+     5.1 [Use Case Diagrams](https://github.com/CankayaUniversity/ceng-407-408-2023-2024-Binel/wiki/Software-Requirement-Specification(SRS)#Use-Case-Diagrams)
 
-6. [Other Requirements](https://github.com/CankayaUniversity/ceng-407-408-2023-2024-Binel/wiki/_new#Other-Requirements)
+6. [Other Requirements](https://github.com/CankayaUniversity/ceng-407-408-2023-2024-Binel/wiki/Software-Requirement-Specification(SRS)#Other-Requirements)
 
-     6.1 [Documentation Requirements](https://github.com/CankayaUniversity/ceng-407-408-2023-2024-Binel/wiki/_new#Documentation-Requirements)
+     6.1 [Documentation Requirements](https://github.com/CankayaUniversity/ceng-407-408-2023-2024-Binel/wiki/Software-Requirement-Specification(SRS)#Documentation-Requirements)
 
-     6.2 [Legal and Regulatory Requirements](https://github.com/CankayaUniversity/ceng-407-408-2023-2024-Binel/wiki/_new#Legal-and-Regulatory-Requirements)
+     6.2 [Legal and Regulatory Requirements](https://github.com/CankayaUniversity/ceng-407-408-2023-2024-Binel/wiki/Software-Requirement-Specification(SRS)#Legal-and-Regulatory-Requirements)
 
 7. [Appendices](https://github.com/CankayaUniversity/ceng-407-408-2023-2024-Binel/wiki/Software-Requirement-Specification(SRS)#Appendices)
 
