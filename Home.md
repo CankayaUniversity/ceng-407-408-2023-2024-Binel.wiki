@@ -12,7 +12,7 @@ Welcome to the ceng-407-408-2023-2024-Binel wiki!
 # Contents
 * [Literature Review](https://github.com/CankayaUniversity/ceng-407-408-2023-2024-Binel/blob/main/Literature%20Review.pdf)
 
-* Project Work Plan
+* [Project Work Plan](https://github.com/CankayaUniversity/ceng-407-408-2023-2024-Binel/blob/main/Work_Plan_B%C4%B0NEL.xlsx)
 
 * [Software Requirement Specification (SRS)](https://github.com/CankayaUniversity/ceng-407-408-2023-2024-Binel/wiki/Software-Requirement-Specification(SRS))
 
