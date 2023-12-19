@@ -92,64 +92,64 @@ Individuals who advocate for and support the Binel Project, contributing to its 
 Entities interested in or collaborating with Binel to support community welfare and engagement initiatives.
 
 ## Overall Description
-### 2.1 Product Perspective
-### 2.2 Development Methodology
-### 2.3 Product Features
-#### 2.3.1 Multiplatform Applications
+### Product Perspective
+### Development Methodology
+### Product Features
+#### Multiplatform Applications
 The Binel platform is designed to offer a range of features that enhance user engagement, accessibility, and functionality. Among these features, the Multiplatform Applications component plays a pivotal role in ensuring a seamless user experience across different devices and operating systems.
 
-##### 2.3.1.1 Cross-Platform Compatibility:
+##### Cross-Platform Compatibility:
 Binel utilizes .NET Multi-platform App UI (MAUI) to create applications that run on various platforms, including Android and iOS.
 The cross-platform compatibility ensures that users can access Binel seamlessly, regardless of their preferred device or operating system.
 
-##### 2.3.1.2 Consistent User Interface:
+##### Consistent User Interface:
 The use of .NET MAUI facilitates the development of a consistent user interface across different platforms.
 Users will experience a unified design and navigation, fostering familiarity and ease of use.
 
-##### 2.3.1.3 Device-Specific Optimization:
+##### Device-Specific Optimization:
 The Binel application is optimized to leverage device-specific features, such as cameras for QR code scanning on mobile devices.
 This optimization enhances the user experience by utilizing platform-specific capabilities.
 
-##### 2.3.1.4 Responsive Design:
+##### Responsive Design:
 Binel's user interface is designed to be responsive and adaptive, ensuring optimal viewing and interaction on a variety of screen sizes and resolutions.
 Users will have a visually pleasing experience, whether they access Binel on a desktop, laptop, tablet, or mobile device.
 
-##### 2.3.1.5 Unified Functionality:
+##### Unified Functionality:
 Regardless of the platform, users can access the full range of Binel functionalities, including donation capabilities, profile management, and post/repost interactions.
 
 This unified functionality promotes a consistent user experience and ensures that users can engage with the platform seamlessly.
 
 The Multiplatform Applications feature is integral to Binel's goal of providing a versatile and user-friendly platform that can be accessed by a broad audience. Through the use of .NET MAUI and thoughtful design considerations, Binel aims to deliver a cohesive and consistent experience across diverse devices and operating systems.
 
-#### 2.4 User Classes and Characteristics
+#### User Classes and Characteristics
 In the Binel Project, various user classes exist, each with distinct characteristics and roles. Understanding these user classes is crucial for tailoring the platform to meet the diverse needs of its audience.
 
-##### 2.4.1 Individual Users:
+##### Individual Users:
 **Characteristics:**
 * Engage with the platform on a personal level.
 * Utilize Binel for individual donations, social interaction, and content creation.
 * Access personalized feeds, profiles, and donation histories.
-##### 2.4.2 Corporate Users:
+##### Corporate Users:
 **Characteristics:**
 * Represent organizations, companies, or institutions on Binel.
 * Engage in corporate donations, social interactions, and content sharing.
 * Access organizational profiles, donation records, and engagement metrics.
-##### 2.4.3 Community Organizations:
+##### Community Organizations:
 **Characteristics:**
 * Non-profits, community groups, and entities promoting mutual aid.
 * Utilize Binel for fundraising, outreach, and community engagement.
 * Access detailed profiles, donation histories, and user interactions.
-##### 2.4.4 Administrators:
+##### Administrators:
 **Characteristics:**
 * Oversee and manage the Binel platform.
 * Responsible for system maintenance, user support, and content moderation.
 * Access administrative tools and dashboards for monitoring and control.
-##### 2.4.5 Technical Team:
+##### Technical Team:
 **Characteristics:**
 * Developers, programmers, and technical experts contributing to the Binel platform's development.
 * Ensure system functionality, security, and performance.
 * Access development tools, version control systems, and debugging resources.
-##### 2.4.6 Project Stakeholders:
+##### Project Stakeholders:
 **Characteristics:**
 * Individuals, organizations, or entities with a vested interest in the success of the Binel Project.
 * Include investors, sponsors, and supporters.
@@ -157,11 +157,11 @@ In the Binel Project, various user classes exist, each with distinct characteris
 
 Understanding the diverse user classes and their characteristics is fundamental for tailoring the Binel platform to meet the unique requirements and expectations of each group. This user-centric approach ensures that Binel effectively serves the needs of both individual and organizational users while providing a comprehensive and inclusive social interaction and donation platform.
 
-#### 2.5 Operating Environment
+#### Operating Environment
 
 The operating environment for the Binel platform encompasses the hardware, software, and network components that collectively support its seamless functionality. Understanding and optimizing this environment is crucial for ensuring the reliability and performance of the Binel web platform and mobile applications.
 
-##### 2.5.1 Hardware Requirements:
+##### Hardware Requirements:
 
 **Web Platform:**
 * Binel is designed to operate efficiently on standard desktops and laptops.
@@ -171,7 +171,7 @@ The operating environment for the Binel platform encompasses the hardware, softw
 * Compatible with a range of mobile devices, including smartphones and tablets.
 * Utilizes device features such as cameras for QR code scanning and touch interfaces for intuitive navigation.
 
-##### 2.5.2 Software Requirements:
+##### Software Requirements:
 
 **Operating Systems:**
 - Binel mobile applications are compatible with Android and iOS operating systems.
@@ -182,23 +182,23 @@ The operating environment for the Binel platform encompasses the hardware, softw
 - Integrates with third-party frameworks and libraries for enhanced functionality.
 
 
-##### 2.5.3 Database System:
+##### Database System:
 
 Binel relies on a robust database system to securely store user profiles, donation records, and application data.
 
 The database system must support efficient data retrieval and storage operations to ensure optimal platform performance.
 
-##### 2.5.4 Network Infrastructure:
+##### Network Infrastructure:
 
 Binel requires a stable and secure network connection for real-time interactions and updates. Implements secure communication protocols (HTTPS) to safeguard user data during transmission.
 
-##### 2.5.5 Development and Testing Tools:
+##### Development and Testing Tools:
 
 Developers utilize integrated development environments (IDEs) for coding and testing.
 
 Version control systems (e.g., Git) are employed to manage code changes and collaboration among the development team.
 
-##### 2.5.6 Third-Party Integrations:
+##### Third-Party Integrations:
 
 Binel integrates with third-party APIs for additional features, such as payment processing and social media connectivity.
 
@@ -206,77 +206,77 @@ Seamless compatibility with external services is essential for uninterrupted ope
 
 The operating environment described above provides the foundation for Binel's cross-platform capabilities, security measures, and overall system performance. Adherence to these requirements ensures that users experience a reliable, secure, and feature-rich interaction with the Binel platform across different devices and operating systems.
 
-#### 2.6 Design and Implementation Constraints
+#### Design and Implementation Constraints
 
 The Binel platform operates within a set of constraints that shape its design and implementation. These constraints, while influencing various aspects of the project, are essential considerations for stakeholders.
 
-##### 2.6.1 Cross-Platform Development
+##### Cross-Platform Development
 
 Constraint: The development approach relies on .NET Multi-platform App UI (MAUI) for cross-platform compatibility.
 
 Impact: The evolution of the .NET MAUI framework may influence development timelines and the integration of new features.
 
-##### 2.6.2 Third-Party API Dependencies
+##### Third-Party API Dependencies
 
 Constraint: Integration with third-party APIs for payment processing and social media connectivity.
 
 Impact: Reliance on external services introduces potential dependencies and requires vigilant monitoring for changes in API functionality.
 
-##### 2.6.3 Security Considerations
+##### Security Considerations
 
 Constraint: The platform's security measures, including HTTPS for data transmission and compliance with payment security standards.
 
 Impact: While ensuring secure operations, security measures may introduce a slight performance overhead, necessitating continuous monitoring.
 
-##### 2.6.4 Database System
+##### Database System
 
 Constraint: Dependence on a specific database system for secure storage of user profiles, donation records, and application data.
 
 Impact: Compatibility considerations with the chosen database system and potential scalability limitations must be addressed.
 
-##### 2.6.5 User Interface Design
+##### User Interface Design
 
 Constraint: Balancing innovative design with familiarity, drawing inspiration from Twitter while introducing unique elements.
 
 Impact: Iterative design processes and feedback loops are crucial to achieving a user interface that strikes the right balance and gains user acceptance.
 
-##### 2.6.6 Agile Development Methodology
+##### Agile Development Methodology
 
 Constraint: Binel follows an agile development methodology, emphasizing adaptability and continuous improvement.
 
 Impact: Frequent iterations and adjustments based on stakeholder feedback may result in evolving requirements throughout the development process.
 
-##### 2.6.7 Resource Constraints
+##### Resource Constraints
 
 Constraint: Resource limitations, including the size of the development team, budget constraints, and time restrictions.
 
 Impact: Balancing feature development, testing, and project timelines within resource constraints may influence the overall project scope.
 
-##### 2.6.8 Technological Accessibility
+##### Technological Accessibility
 
 Constraint: Ensuring that the Binel platform is accessible to users with diverse technological capabilities and devices.
 
 Impact: Incorporating design considerations and testing procedures to accommodate users with varying technological accessibilities.
 
-##### 2.6.9 Compatibility Across Various Platforms
+##### Compatibility Across Various Platforms
 
 Constraint: Binel must be compatible with various platforms, including web browsers, Android, and iOS devices.
 
 Impact: Rigorous testing and optimization efforts to ensure consistent functionality and user experience across diverse platforms.
 
-##### 2.6.10 Adherence to Educational Standards and Regulations
+##### Adherence to Educational Standards and Regulations
 
 Constraint: Compliance with educational standards and regulations relevant to the Binel platform's educational aspects.
 
 Impact: Additional considerations and potential modifications to align with educational standards, ensuring a responsible and compliant platform.
 
-##### 2.6.11 Budget and Time Constraints
+##### Budget and Time Constraints
 
 Constraint: The Binel Project operates within defined budgetary limits and time constraints.
 
 Impact: Strategic allocation of resources and meticulous project management to optimize development progress within the specified budget and timeline.
 
-##### 2.6.12 Optimize for Diverse User Groups
+##### Optimize for Diverse User Groups
 
 Constraint: The platform must be optimized to cater to the diverse needs and preferences of various user groups.
 
