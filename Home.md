@@ -14,7 +14,7 @@ Welcome to the ceng-407-408-2023-2024-Binel wiki!
 
 * Project Work Plan
 
-* Software Requirement Specification (SRS)
+* [Software Requirement Specification (SRS)](https://github.com/CankayaUniversity/ceng-407-408-2023-2024-Binel/wiki/Software-Requirement-Specification(SRS))
 
 * Software Design Document (SDD)
 
