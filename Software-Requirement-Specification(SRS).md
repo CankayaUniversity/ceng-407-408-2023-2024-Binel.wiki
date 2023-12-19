@@ -50,7 +50,7 @@
 
      6.2 [Legal and Regulatory Requirements](https://github.com/CankayaUniversity/ceng-407-408-2023-2024-Binel/wiki/_new#Legal-and-Regulatory-Requirements)
 
-7. [Appendices](https://github.com/CankayaUniversity/ceng-407-408-2023-2024-Binel/wiki/_new#Appendices)
+7. [Appendices](https://github.com/CankayaUniversity/ceng-407-408-2023-2024-Binel/wiki/Software-Requirement-Specification(SRS)#Appendices)
 
 
 
