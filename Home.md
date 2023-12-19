@@ -10,9 +10,12 @@ Welcome to the ceng-407-408-2023-2024-Binel wiki!
   - [Serkan ŞAHİNOĞLU](https://github.com/Serkanjim)
 
 # Contents
+* Literature Review
 
-# Project Report-Ceng407
+* Project Work Plan
 
-# Literature Review
+* Software Requirement Specification (SRS)
 
-# Project Work Plan
+* Software Design Document (SDD)
+
+* Project Report-Ceng407
