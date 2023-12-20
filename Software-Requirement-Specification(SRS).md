@@ -413,5 +413,11 @@ Change Management Documentation includes change logs documenting system modifica
 
 
 ### Legal and Regulatory Requirements
+
+#### User Agreements:
+##### Terms of Service (ToS): Binel acknowledges the importance of a robust Terms of Service agreement to establish the rules and guidelines for user engagement on the platform. This document outlines permissible behavior, rules of engagement, and limitations of liability, fostering a transparent and fair environment for all users.
+
+
+
 ## Appendices
 ***
