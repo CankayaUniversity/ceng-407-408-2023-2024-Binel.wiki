@@ -379,7 +379,7 @@ These non-functional requirements are essential for ensuring the Binel platform'
 ### Use Case Diagrams
 
 #### Login Requirement Description & Use Case
-##### Use Case:
+#### Use Case:
 
 ##### Actors:
 
@@ -409,6 +409,7 @@ Log in  use case encapsulates the intricate process through which a user gains a
 ##### Alternative Flow:
 
 * Invalid Credentials:
+
   If the entered credentials are incorrect, the system notifies the user and provides an option to reset the password or try again.
 
 
@@ -420,12 +421,68 @@ Log in  use case encapsulates the intricate process through which a user gains a
 ##### Exceptions:
 
 * Account Lockout:
+
 After a certain number of unsuccessful login attempts, the system may temporarily lock the account for security reasons, and the user must follow a recovery process.
 
 
-##### Diagram: 
+#### Diagram: 
 
 ![Ekran Görüntüsü (185)](https://github.com/CankayaUniversity/ceng-407-408-2023-2024-Binel/assets/124286974/342f848e-a43d-4137-95dc-07fe693f155e)
+
+
+
+####  Donate Requirement Description & Use Case
+#### Use Case:
+
+##### Actors:
+
+* Registered user
+* Payment System
+
+##### Description:
+
+In the payment use case section, the user wants to complete the payment process with the donation amount and motivation message user  has determined for the donation platform user  has chosen on the Binel platform.
+
+##### Preconditions:
+
+* The user is logged into the Binel platform.
+* The user has selected a campaign or organization for donation.
+
+
+##### Main Flow:
+
+* The user selects the campaign or organization they want to donate to on the Binel platform.
+* The user determines the donation amount.
+* The user enters payment information (card information, certificate information).
+* The user adds a motivational message.
+* The user clicks on the "Donate" button.
+* The payment system verifies the user's card information and processes the donation.
+* The user is sent confirmation that the donation has been completed successfully.
+* The user can see the details of his donation on the Binel platform.
+
+
+##### Alternative Flow:
+
+* User Enters Payment Information Incorrectly:
+
+If the user enters the payment information incorrectly, the system informs the user about this and asks him to make corrections.
+
+
+##### Postconditions:
+
+* The user receives confirmation of a successful donation.
+* The donation details are accessible to the user on the Binel platform.
+
+
+##### Exceptions:
+
+* The user can cancel the donation process at any stage.
+* The payment system notifies the user if the donation amount cannot be withdrawn or if an error occurs.
+
+
+#### Diagram: 
+
+![Ekran Görüntüsü (186)](https://github.com/CankayaUniversity/ceng-407-408-2023-2024-Binel/assets/124286974/3185f763-021d-4cfe-a94c-328d5127ed64)
 
 
 
