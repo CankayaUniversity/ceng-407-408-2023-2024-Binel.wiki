@@ -295,8 +295,68 @@ Understanding and navigating these constraints collectively contribute to the su
 #### Dependencies 
 ## Non-functional Requirements
 ### Performance Requirements
+
+#### Response Time:
+The Binel platform shall have a maximum response time of 2 seconds for critical user interactions, such as loading the Home Page, donating, or posting/reposting content.
+#### Concurrent Users:
+The system must support at least 10,000 concurrent users without significant degradation in performance, ensuring a smooth experience during peak usage periods.
+
+#### Scalability:
+The platform should be designed to scale horizontally to accommodate increasing users. Scalability tests will be conducted to ensure optimal performance as the user base expands.
+
+#### Data Retrieval Time:
+The average time to retrieve user profiles, donation records, and other application data should be at most 500 milliseconds to maintain responsiveness and user engagement.
+
+#### Mobile Application Performance:
+The application should load within 3 seconds on mobile devices, and interactions such as scrolling, posting, and donating should be responsive, providing a seamless mobile user experience.
+
 ### Security Requirements
+#### Data Encryption:
+All sensitive user data, including personal information and financial transactions, must be encrypted using industry-standard encryption algorithms during transmission and storage.
+
+#### User Authentication:
+Secure authentication mechanisms, such as multi-factor authentication, shall be implemented to ensure that only authorized users have access to their accounts and sensitive functionalities.
+
+#### Authorization Controls:
+Role-based access controls (RBAC) shall be enforced to restrict access to administrative features, ensuring that only authorized personnel can perform system management tasks.
+
+#### Secure APIs:
+APIs for third-party integrations shall implement secure communication protocols (HTTPS) to protect against unauthorized access and data breaches.
+
+#### Regular Security Audits:
+Regular security audits and vulnerability assessments shall be conducted to identify and address potential security threats. Updates and patches will be quickly applied to reduce security risks.
+
 ### Usability Requirements
+#### User Interface Consistency:
+The user interface across the web and mobile applications shall maintain a consistent design, navigation, and interaction patterns, promoting a unified and intuitive user experience.
+
+#### Accessibility:
+The platform shall adhere to accessibility standards (e.g., WCAG) to ensure that users with disabilities can access and interact with the application. This includes providing alternative text for images, keyboard navigation, and other accessibility features.
+
+#### Onboarding Process:
+The onboarding process for new users shall be user-friendly and straightforward, guiding users through account creation, profile setup, and critical features of the platform.
+
+#### Help and Support:
+A comprehensive help and support system, including FAQs and in-app guidance, shall assist users in understanding platform features, making donations, and resolving issues.
+
+### Reliability and Availability
+
+#### System Uptime:
+The Binel platform shall maintain a minimum uptime of 99.9%, ensuring continuous availability for users. Scheduled maintenance activities should be communicated to users in advance.
+
+#### Disaster Recovery:
+A robust disaster recovery plan shall be in place to minimize downtime during system failures or data loss. Regular backups and recovery procedures will be tested and documented.
+
+#### Redundancy:
+Critical components of the system, such as databases and servers, shall be configured with redundancy to ensure fault tolerance and minimize service disruptions in case of hardware failures.
+
+#### Monitoring and Alerts:
+Proactive monitoring tools shall be implemented to detect performance issues, security breaches, or potential system failures. Automated alerts will be configured to notify the technical team promptly.
+
+These non-functional requirements are essential for ensuring the Binel platform's performance, security, usability, and reliability, contributing to a positive user experience and the project's overall success.
+
+
+
 ## System Models
 ### Use Case Diagrams
 ## Other Requirements
