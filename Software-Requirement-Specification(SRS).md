@@ -381,11 +381,11 @@ These non-functional requirements are essential for ensuring the Binel platform'
 #### Login Requirement Description & Use Case
 ##### Use Case:
 
- Actors:
+Actors:
 * Primary Actor:User (Individual) , User (Organization) 
 * Secondary Actor: System (for authentication)
 
- Description:
+Description:
 Log in  use case encapsulates the intricate process through which a user gains access to the Binel system by providing valid credentials—specifically, an email or mobile phone and password combination. Successful authentication grants the user entry into their individualized dashboard, empowering them to engage in various activities within the Binel platform.There are two options for user log in: individual users  and organization users.
 
 
