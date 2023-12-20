@@ -315,6 +315,15 @@ The mobile application's visual appeal will be maintained by ensuring a consiste
 
 #### Data Processing Time:
 Efficient data processing is fundamental, and the backend of the Binel platform should process and retrieve user data within a maximum of 1 second. This swift data processing time is essential for providing real-time information to users, contributing to the overall responsiveness and effectiveness of the platform.
+
+
+#### Cross-Platform Compatibility:
+Binel shall exhibit cross-platform compatibility, supporting major web browsers (Chrome, Firefox, Safari) and mobile platforms (iOS, Android). This ensures a consistent and accessible user experience across various devices and browsers, expanding the platform's reach and accessibility to a wider audience.
+
+
+
+#### Reliability and Uptime:
+Aiming for a minimum of 99.99% uptime over a one-year period, including scheduled maintenance, demonstrates Binel's commitment to reliability. High reliability and uptime are critical for maintaining continuous availability, instilling trust in users and ensuring the platform is accessible whenever needed.
 ***
 
 
