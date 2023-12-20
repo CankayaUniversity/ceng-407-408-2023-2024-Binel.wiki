@@ -300,18 +300,24 @@ Understanding and navigating these constraints collectively contribute to the su
 ### Performance Requirements
 
 #### Response Time:
-The Binel platform shall have a maximum response time of 2 seconds for critical user interactions, such as loading the Home Page, donating, or posting/reposting content.
-#### Concurrent Users:
-The system must support at least 10,000 concurrent users without significant degradation in performance, ensuring a smooth experience during peak usage periods.
+The Binel platform shall prioritize quick response times, ensuring that user interactions receive a system response within a maximum of 2 seconds under normal load conditions. This commitment to rapid response aims to create a seamless and efficient user experience, minimizing any delays or interruptions during interactions with the platform.
 
-#### Scalability:
-The platform should be designed to scale horizontally to accommodate increasing users. Scalability tests will be conducted to ensure optimal performance as the user base expands.
+#### Simultaneous User Capacity:
+To accommodate a diverse user base, the system must support a minimum of 1000 concurrent users during peak usage hours. This high simultaneous user capacity ensures that the platform can handle significant user traffic without compromising performance, guaranteeing accessibility even during periods of heightened demand.
 
-#### Data Retrieval Time:
-The average time to retrieve user profiles, donation records, and other application data should be at most 500 milliseconds to maintain responsiveness and user engagement.
+#### Loading Time:
+The web and mobile applications of Binel should load swiftly, targeting a loading time of within 3 seconds on standard internet connections. Fast loading times are crucial for enhancing user satisfaction, reducing bounce rates, and fostering a positive user experience by minimizing wait times.
 
-#### Mobile Application Performance:
-The application should load within 3 seconds on mobile devices, and interactions such as scrolling, posting, and donating should be responsive, providing a seamless mobile user experience.
+
+#### Frame Rate:
+The mobile application's visual appeal will be maintained by ensuring a consistent frame rate of at least 30 frames per second (fps). This commitment to a smooth frame rate contributes to an engaging and visually appealing user interface, ensuring that animations and transitions are seamless and responsive.
+
+
+#### Data Processing Time:
+Efficient data processing is fundamental, and the backend of the Binel platform should process and retrieve user data within a maximum of 1 second. This swift data processing time is essential for providing real-time information to users, contributing to the overall responsiveness and effectiveness of the platform.
+***
+
+
 
 ### Security Requirements
 #### Data Encryption:
@@ -366,3 +372,4 @@ These non-functional requirements are essential for ensuring the Binel platform'
 ### Documentation Requirements
 ### Legal and Regulatory Requirements
 ## Appendices
+***
