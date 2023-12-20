@@ -381,12 +381,57 @@ These non-functional requirements are essential for ensuring the Binel platform'
 #### Login Requirement Description & Use Case
 ##### Use Case:
 
-Actors:
+##### Actors:
+
 * Primary Actor:User (Individual) , User (Organization) 
 * Secondary Actor: System (for authentication)
 
-Description:
+##### Description:
+
 Log in  use case encapsulates the intricate process through which a user gains access to the Binel system by providing valid credentials—specifically, an email or mobile phone and password combination. Successful authentication grants the user entry into their individualized dashboard, empowering them to engage in various activities within the Binel platform.There are two options for user log in: individual users  and organization users.
+
+##### Preconditions:
+
+* The Binel application is installed and running.
+* The user has a registered account with a valid phone number or email address.
+
+##### Main Flow:
+
+* The user navigates to the Binel application's login page.
+* The system prompts the user to enter their registered phone number or email address.
+* The user provides the required information.
+* The system requests the user's password.
+* The user enters the password.
+* The system verifies the provided credentials against the registered information.
+* If the credentials are valid, the user is successfully logged in.
+* The system grants access to the user's personalized dashboard and features.
+
+##### Alternative Flow:
+
+* Invalid Credentials:
+If the entered credentials are incorrect, the system notifies the user and provides an option to reset the password or try again.
+
+
+##### Postconditions:
+
+* The user gains access to the Binel platform upon successful login.
+* The system remains secure, and the user is granted appropriate permissions.
+
+##### Exceptions:
+
+* Account Lockout:
+After a certain number of unsuccessful login attempts, the system may temporarily lock the account for security reasons, and the user must follow a recovery process.
+
+
+
+
+
+
+
+
+
+
+
 
 
 
