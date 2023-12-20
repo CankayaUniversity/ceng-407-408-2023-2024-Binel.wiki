@@ -416,7 +416,30 @@ Change Management Documentation includes change logs documenting system modifica
 
 #### User Agreements:
 
-##### Terms of Service (ToS): Binel acknowledges the importance of a robust Terms of Service agreement to establish the rules and guidelines for user engagement on the platform. This document outlines permissible behavior, rules of engagement, and limitations of liability, fostering a transparent and fair environment for all users.
+##### Terms of Service (ToS): 
+Binel acknowledges the importance of a robust Terms of Service agreement to establish the rules and guidelines for user engagement on the platform. This document outlines permissible behavior, rules of engagement, and limitations of liability, fostering a transparent and fair environment for all users.
+
+##### End User License Agreement (EULA): 
+In cases where software is downloadable or requires installation, Binel recognizes the necessity of an End User License Agreement (EULA). This agreement delineates the terms under which users can use the software, ensuring clarity and adherence to legal requirements.
+
+
+#### Privacy Policies: 
+
+##### Data Collection and Usage:
+Binel's privacy policy is designed to be transparent, explicitly detailing the types of user data collected, the purposes of collection, and how this data will be utilized within the platform. This commitment to transparency empowers users to make informed decisions about their data.
+
+##### Data Security Measures:
+Binel prioritizes the security of user data, committing to robust security measures such as encryption, secure storage, and protective mechanisms against unauthorized access. This safeguards user information from potential threats and breaches.
+
+##### Data Sharing and Third-Party Partnerships:
+Binel is dedicated to transparent communication regarding the sharing of user data with third-party entities, clearly stating the purposes of such sharing. This ensures that users are aware of and consent to any external collaborations involving their data.
+
+
+
+
+
+
+
 
 
 
