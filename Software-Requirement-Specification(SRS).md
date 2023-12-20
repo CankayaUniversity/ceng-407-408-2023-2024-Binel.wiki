@@ -409,7 +409,7 @@ Log in  use case encapsulates the intricate process through which a user gains a
 ##### Alternative Flow:
 
 * Invalid Credentials:
-If the entered credentials are incorrect, the system notifies the user and provides an option to reset the password or try again.
+  If the entered credentials are incorrect, the system notifies the user and provides an option to reset the password or try again.
 
 
 ##### Postconditions:
