@@ -435,6 +435,56 @@ Binel prioritizes the security of user data, committing to robust security measu
 Binel is dedicated to transparent communication regarding the sharing of user data with third-party entities, clearly stating the purposes of such sharing. This ensures that users are aware of and consent to any external collaborations involving their data.
 
 
+#### Regulatory Compliance:
+
+##### KVKK (Kişisel Verilerin Korunması Kanunu): 
+Binel is fully compliant with Turkey's Personal Data Protection Law (KVKK), upholding the lawful processing and protection of personal data. This commitment aligns with the platform's dedication to privacy and data security.
+
+##### Accessibility Compliance: 
+Accessibility Compliance is a pivotal aspect of Binel's commitment to creating an inclusive and user-friendly donation platform. The platform adheres to widely recognized accessibility standards, such as the Web Content Accessibility Guidelines (WCAG), to ensure that individuals with disabilities can seamlessly navigate, interact, and contribute to the Binel community.The implementation of WCAG guidelines involves various considerations, including providing alternative text for non-text content, ensuring keyboard accessibility, and creating a logical and intuitive navigation structure. Binel takes proactive measures to make its web and mobile applications perceivable, operable, and understandable for users with diverse abilities.This commitment to accessibility extends to features such as adaptable text sizes, sufficient color contrast, and the compatibility of assistive technologies. By following these standards, Binel aims to eliminate barriers and enhance the overall user experience for individuals with disabilities, fostering an environment where everyone can participate in the donation process without encountering undue challenges. Binel's dedication to Accessibility Compliance underscores its mission to make philanthropy accessible to all, regardless of individual abilities or disabilities.
+
+##### Payment Regulations:
+Binel complies with relevant payment regulations to ensure the secure and protected processing of financial transactions on the platform. This commitment is integral to fostering user trust in the donation process.
+
+
+#### Data Retention Policies:
+
+##### Defined Data Retention Policies: 
+Binel has clearly defined policies on how long user data will be retained, emphasizing transparency in data management. Users are informed of these policies, and procedures for data deletion upon user request or account closure are in place.
+
+
+##### Cookie Policies: 
+Binel maintains a transparent cookie policy outlining the types of cookies used, their purposes, and mechanisms for user consent. This commitment to clear communication empowers users to manage their cookie preferences.
+
+##### Children's Online Privacy Protection Act (COPPA) Compliance:
+Binel ensures compliance with COPPA if the platform targets or knowingly collects information from children under 13. Parental consent is obtained before collecting any personal information from minors.
+
+##### GDPR (General Data Protection Regulation) Compliance:
+If catering to users in the European Union, Binel is committed to GDPR compliance, including user consent mechanisms and the right to be forgotten. This commitment aligns with Binel's dedication to global privacy standards.
+
+#### Dispute Resolution Mechanisms:
+
+##### Clear Dispute Resolution Mechanisms:
+Binel provides clear mechanisms for dispute resolution, including contact information for dispute resolution entities and legal authorities. This commitment reinforces Binel's dedication to fair conflict resolution.
+
+#### Updates and Amendments:
+
+##### Notification of Updates:
+Binel is committed to notifying users of any updates or amendments to legal agreements and policies, ensuring transparency and providing users with the opportunity to review and consent when required. This commitment fosters a relationship of trust between Binel and its users.
+
+
+#### Ethical Considerations:
+
+##### Incorporation of Ethical Considerations:
+Binel incorporates ethical considerations into its operations, ensuring the responsible use of the platform in line with societal norms and values. This commitment reflects Binel's dedication to fostering a socially responsible donation platform.
+
+
+
+
+
+
+
+
 
 
 
