@@ -423,6 +423,15 @@ Log in  use case encapsulates the intricate process through which a user gains a
 After a certain number of unsuccessful login attempts, the system may temporarily lock the account for security reasons, and the user must follow a recovery process.
 
 
+##### Diagram: 
+
+![Ekran Görüntüsü (185)](https://github.com/CankayaUniversity/ceng-407-408-2023-2024-Binel/assets/124286974/342f848e-a43d-4137-95dc-07fe693f155e)
+
+
+
+
+
+
 
 
 
