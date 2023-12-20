@@ -379,6 +379,39 @@ These non-functional requirements are essential for ensuring the Binel platform'
 ### Use Case Diagrams
 ## Other Requirements
 ### Documentation Requirements
+
+#### System Architecture Documentation:
+System Architecture Documentation for the Binel project is imperative in providing a comprehensive understanding of the system's structure. This includes detailed architectural diagrams showcasing components, modules, and their interactions. Furthermore, it encompasses a description of the technologies, frameworks, and libraries integral to the system architecture. The documentation delves into the intricacies of data flow, elucidates user authentication mechanisms, and identifies integration points with external systems, ensuring a holistic view for stakeholders.
+
+#### User Guides:
+User Guides are pivotal in facilitating a seamless interaction with the Binel platform. End User Documentation, tailored for both web and mobile applications, offers clear and concise instructions on platform navigation, donation procedures, and feature interactions. Troubleshooting guides are included to address common user issues, enhancing the overall user experience.
+
+
+#### Admin Documentation:
+Admin Documentation is designed for those overseeing the Binel system, providing insights into user management, donation monitoring, and other administrative tasks. It includes security guidelines and best practices, empowering administrators to safeguard the system and its users effectively.
+
+
+#### Technical Specifications:
+Technical Specifications cater to developers, offering in-depth information on both front-end and back-end components. API documentation details endpoints, request-response formats, and authentication mechanisms. Simultaneously, database schema documentation visually represents the underlying database structure and relationships between entities, serving as a crucial resource for development teams.
+
+
+#### Testing Documentation:
+Testing Documentation ensures the robustness of the Binel system. Test plans outline the scope, approach, and required resources for various testing phases, including unit testing, integration testing, and user acceptance testing. Comprehensive test cases, complete with expected outcomes, guarantee thorough coverage of system functionalities. Performance testing documentation details various scenarios, associated metrics, and resultant performance results, contributing to the system's reliability and efficiency.
+
+
+#### Project Management Documentation:
+Project Management Documentation includes a project charter providing an overview of objectives, scope, and stakeholders. The project schedule, with milestones, deadlines, and resource allocation, ensures effective project planning. A risk management plan identifies potential risks and outlines mitigation strategies, enhancing the project's resilience.
+
+
+#### Legal and Compliance Documentation:
+Legal and Compliance Documentation ensures adherence to relevant data protection laws, payment regulations, and other legal requirements. Terms of Service and Privacy Policy documents are provided for end users, establishing transparency and compliance.
+
+
+
+#### Change Management Documentation:
+Change Management Documentation includes change logs documenting system modifications, encompassing feature additions, bug fixes, and updates. Version control documentation outlines the branching strategy and release management process, ensuring systematic evolution and enhancement of the Binel system.
+
+
 ### Legal and Regulatory Requirements
 ## Appendices
 ***
