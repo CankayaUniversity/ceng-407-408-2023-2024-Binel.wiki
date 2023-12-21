@@ -602,6 +602,75 @@ If the user enters the payment information incorrectly, the system informs the u
 
 
 
+####  System Register Page Description & Use Case
+
+#### Use Case:
+
+##### Actors:
+
+* User (Individual): An individual who wants to make a donation and perform personal transactions within the system. 
+* User (Organization): A representative user for a foundation or organization that will receive donations.
+* System (For Authentication): The system managing the user authentication process. 
+
+System (Registration): The system responsible for managing the user registration process.
+
+##### Description:
+
+Register use case encapsulates the process through which a user becomes part of the Binel system by creating a valid account. This functionality is designed exclusively for users who intend to make a donation. Users accessing our application through mobile markets or our website will be directed to the registration page. The page is specifically designed for the creation of accounts for users who wish to contribute through donations. Accounts for foundations and organizations that will receive donations will be managed by administrator admins appointed by the system.
+
+##### Preconditions:
+
+* The Binel application is installed and actively running.
+* The user has downloaded the application from mobile markets or accessed the website.
+* The user possesses an active and valid mobile phone number or email address.
+
+
+##### Main Flow:
+
+* The user navigates to the registration page of the Binel application.
+* The user completes the required personal information on the registration page, including Name, Surname, a valid email, a valid mobile phone number, a valid Citizenship ID, Birth Date, and Password.
+* The system checks if the entered information matches any existing user accounts.
+* Existing User: If there is a match, an error message is displayed, notifying the user that the registration cannot be completed. Additionally, a security notification is sent via email, and the user is directed to the login page.
+* If no existing user is found, the system prompts the user to verify their identity through SMS or email.
+* The user successfully completes the SMS or email verification process.
+* Upon successful verification, the user is redirected to the login page.
+
+
+
+##### Alternative Flow:
+
+* Unsuccessful Verification: If the SMS or email verification fails, the system notifies the user and provides options to resend the verification or correct the information. 
+
+If the user enters the payment information incorrectly, the system informs the user about this and asks him to make corrections.
+
+
+##### Postconditions:
+
+* The user has a registered account in the Binel system.
+* Successfully verified users are redirected to the login page for further access.
+
+
+
+##### Exceptions:
+
+Account Lockout: 
+* After three consecutive unsuccessful verification attempts, the user's account will be temporarily locked for 10 minutes. During this time, the user cannot attempt to create an account.
+* Existing User during Registration: If the entered information matches an existing user account, an error message is displayed, notifying the user that the registration cannot be completed. Additionally, a security notification is sent via email, and the user is directed to the login page.
+
+
+
+#### Diagram: 
+![Start](https://github.com/CankayaUniversity/ceng-407-408-2023-2024-Binel/assets/147702095/451280cf-bb4b-49e7-9e61-381e09abbd53)
+
+
+
+
+
+
+
+
+
+
 
 ## Other Requirements
 ### Documentation Requirements
