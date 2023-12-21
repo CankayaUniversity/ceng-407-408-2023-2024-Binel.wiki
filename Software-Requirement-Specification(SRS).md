@@ -667,6 +667,61 @@ Account Lockout:
 
 
 
+####  Donate Post Sharing & Use Case
+
+#### Use Case:
+
+##### Actors:
+
+* User (Individual): Individual donor.
+* User (Organization): Organization receiving donations.
+
+
+##### Description:
+
+The Donate Post Sharing page provides a space for users to share certificates and posts related to their donations, allowing interaction with other users. During certificate sharing, measures are taken against inappropriate content and misuse. If inappropriate content is detected, the user is warned, and correction is expected. Additionally, accounts displaying continuous inappropriate behavior are permanently banned. To make a share, users must have made a successful donation within the last 7 days.
+
+##### Preconditions:
+
+* Binel application is installed and operational. The user has created an account and logged in. The user has made a successful donation within the last 7 days. 
+
+
+
+##### Main Flow:
+
+* The user accesses the "Donate Post Sharing" page in the Binel application. To make a share, the user must have made a successful donation within the last 7 days.
+*  Donation Condition: If the user has not made a successful donation within the last 7 days, permission to share is denied, and the user is informed. 
+*  Individual donors can create certificates and posts related to the organization they donated to. The shared content is reviewed by a moderation algorithm. 
+*  Inappropriate Content: If the moderation algorithm detects inappropriate content, the user is warned, and correction is expected. 
+*  Misuse: Accounts displaying continuous inappropriate and misuse behavior are permanently banned. 
+*  Organizations receiving donations can share details of received donations. Users and organizations can like and comment on shares. Users can share posts on other social media platforms. 
+*  Users can filter shares by categories.
+
+
+
+##### Alternative Flow:
+
+*  Incomplete Information Entry: Description: If the user leaves donation certificate or details incomplete, Action: The system displays a warning and requests the addition of missing information. Inappropriate Content Detected: Description: If the moderation algorithm detects inappropriate content in the shared content, Action: The user is warned, and they are required to correct or change the content. Misuse Detected: Description: If continuous inappropriate and misuse behavior is detected in user accounts, Action: The user account is permanently banned.
+
+
+
+##### Postconditions:
+
+* If the user has made a successful donation and meets the donation conditions, the share is successfully completed. Users and organizations can like and comment on shares. Users can share posts on other social media platforms. Measures are taken in case of inappropriate content and misuse. Users can filter shares by categories.
+
+
+
+
+##### Exceptions:
+
+* Donation Condition Not Met: Description: If the user has not made a successful donation within the last 7 days, Action: Permission to share is denied, and the user is informed.
+
+
+
+
+#### Diagram: 
+![2 di](https://github.com/CankayaUniversity/ceng-407-408-2023-2024-Binel/assets/147702095/d1c9a1dc-5c7c-4d6a-8943-8a668252fb51)
+
 
 
 
