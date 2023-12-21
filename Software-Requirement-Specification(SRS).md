@@ -293,9 +293,102 @@ Understanding and navigating these constraints collectively contribute to the su
 ### Design and Implementation Constraints
 ## Functional Requirements
 ### Description
+Functional requirements define the specific behaviors, features, and interactions of the Binel platform. These requirements focus on what the system must do to meet the needs of its users and stakeholders.
+
 #### Inputs
+##### User Registration Information:
+**Input:**
+User provides registration information, including username, password, email address, and additional profile details.
+
+**Purpose:**
+To create a user account and establish user identity within the Binel platform.
+
+##### Donation Details:
+**Input:**
+Donor specifies donation details, such as donation amount, recipient (user or organization), and optional personalized message.
+
+**Purpose:**
+To facilitate the process of making donations on the platform.
+
+##### Post and Repost Content:
+
+**Input:**
+Users input text, media files, or links when creating or reposting content.
+
+**Purpose:**
+To enable users to share information, updates, or stories with the Binel community.
+##### Profile Information:
+
+**Input:**
+Users and organizations provide or update profile information, including descriptions, images, and links.
+
+**Purpose:**
+To showcase user and organizational details on profile pages for transparency and connection.
+
+##### Administrative Commands:
+
+**Input:**
+Authorized administrators may input commands related to system management, content moderation, and user support.
+
+**Purpose:**
+To manage and maintain the Binel platform efficiently.
+
 #### Outputs
+
+##### User Registration Confirmation:
+
+**Output:** Confirmation message and/or email sent to the user upon successful registration.
+
+**Purpose:** To inform users that their registration was successful.
+
+##### Donation Acknowledgment:
+
+**Output:** Acknowledgment message sent to the donor and recipient upon successful donation.
+
+**Purpose:** To confirm and express gratitude for the donation.
+
+##### Posted and Reposted Content:
+
+**Output:** Shared content appears on the user's profile and in the feeds of users who follow them.
+**Purpose:** To distribute user-generated content and foster community engagement.
+
+##### Updated Profile Information:
+
+**Output:** Updated profile information is displayed on the user's or organization's profile page.
+
+**Purpose:** To reflect changes in user or organizational details for transparency.
+
+##### System Status and Notifications:
+
+**Output:** System status messages and notifications for administrators regarding user activities, content reports, and platform health.
+
+**Purpose:** To keep administrators informed and facilitate effective platform management.
+
 #### Dependencies 
+
+##### User Authentication Service:
+
+**Dependency:** The system relies on a secure and reliable user authentication service to validate user credentials during registration and login processes.
+
+##### Payment Processing API:
+
+**Dependency:** The Binel platform integrates with a payment processing API to facilitate secure and efficient donation transactions.
+
+##### External Content Hosting Services:
+
+**Dependency:** For media content, the platform may utilize external hosting services to store and retrieve images, videos, or other media files.
+
+##### Network Infrastructure:
+
+**Dependency:** The platform's functionality depends on a stable and secure network infrastructure to ensure real-time interactions and updates.
+
+##### Database Management System:
+
+**Dependency:** The platform relies on a robust database management system to store and retrieve user profiles, donation records, and application data securely.
+
+These inputs, outputs, and dependencies collectively define the functional aspects of the Binel platform, ensuring that it operates effectively and meets the expectations of its users and stakeholders.
+
+
 ## Non-functional Requirements
 ### Performance Requirements
 
