@@ -145,7 +145,7 @@ In the Binel Project, various user classes exist, each with distinct characteris
 
 Understanding the diverse user classes and their characteristics is fundamental for tailoring the Binel platform to meet the unique requirements and expectations of each group. This user-centric approach ensures that Binel effectively serves the needs of both individual and organizational users while providing a comprehensive and inclusive social interaction and donation platform.
 
-#### Operating Environment
+#### Operating Environments
 
 The operating environment for the Binel platform encompasses the hardware, software, and network components that collectively support its seamless functionality. Understanding and optimizing this environment is crucial for ensuring the reliability and performance of the Binel web platform and mobile applications.
 
