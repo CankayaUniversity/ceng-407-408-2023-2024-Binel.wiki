@@ -142,21 +142,6 @@ In the Binel Project, various user classes exist, each with distinct characteris
 * Non-profits, community groups, and entities promoting mutual aid.
 * Utilize Binel for fundraising, outreach, and community engagement.
 * Access detailed profiles, donation histories, and user interactions.
-##### Administrators:
-**Characteristics:**
-* Oversee and manage the Binel platform.
-* Responsible for system maintenance, user support, and content moderation.
-* Access administrative tools and dashboards for monitoring and control.
-##### Technical Team:
-**Characteristics:**
-* Developers, programmers, and technical experts contributing to the Binel platform's development.
-* Ensure system functionality, security, and performance.
-* Access development tools, version control systems, and debugging resources.
-##### Project Stakeholders:
-**Characteristics:**
-* Individuals, organizations, or entities with a vested interest in the success of the Binel Project.
-* Include investors, sponsors, and supporters.
-* Seek updates, reports, and insights into the project's progress and impact.
 
 Understanding the diverse user classes and their characteristics is fundamental for tailoring the Binel platform to meet the unique requirements and expectations of each group. This user-centric approach ensures that Binel effectively serves the needs of both individual and organizational users while providing a comprehensive and inclusive social interaction and donation platform.
 
