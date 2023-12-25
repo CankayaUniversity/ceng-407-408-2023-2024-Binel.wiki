@@ -96,7 +96,13 @@ Entities interested in or collaborating with Binel to support community welfare 
 
 ## Overall Description
 ### Product Perspective
+
+Binel operates as a sophisticated multiplatform application, leveraging the capabilities of .NET MAUI for consistent user experiences across Android and iOS devices. The application features an intelligently designed Home page, providing users with a personalized feed and easy access to features such as donation functionalities, user and organizational profile pages, and dynamic post and repost capabilities. The user interface draws inspiration from the familiarity of Twitter, combining it with innovative elements for an enriched user experience.
+
 ### Development Methodology
+
+The development methodology for Binel aligns with an agile approach, emphasizing adaptability, collaboration, and efficiency. .NET MAUI is selected to ensure seamless integration across diverse platforms, allowing for a cohesive user experience. The iterative development process incorporates regular sprints, feedback loops, and continuous improvements based on stakeholder input. The agile methodology enables the Binel team to respond promptly to evolving requirements and deliver a cutting-edge application that surpasses user expectations. Regular stakeholder interactions are pivotal in shaping the application's features, ensuring that Binel remains a robust and user-centric platform.
+
 ### Product Features
 #### Multiplatform Applications
 The Binel platform is designed to offer a range of features that enhance user engagement, accessibility, and functionality. Among these features, the Multiplatform Applications component plays a pivotal role in ensuring a seamless user experience across different devices and operating systems.
