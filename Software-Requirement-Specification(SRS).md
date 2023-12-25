@@ -16,7 +16,7 @@
 
      2.2 [Product Features](https://github.com/CankayaUniversity/ceng-407-408-2023-2024-Binel/wiki/Software-Requirement-Specification(SRS)#Product-Features)
 
-     2.3 [User Classes and Characteristics](https://github.com/CankayaUniversity/ceng-407-408-2023-2024-Binel/wiki/Software-Requirement-Specification(SRS)#user-classes-and-characteristics-1)
+     2.3 [User Classes and Characteristics](https://github.com/CankayaUniversity/ceng-407-408-2023-2024-Binel/wiki/Software-Requirement-Specification(SRS)#user-classes-and-characteristics)
 
      2.4 [Operating Environments](https://github.com/CankayaUniversity/ceng-407-408-2023-2024-Binel/wiki/Software-Requirement-Specification(SRS)#Operating-Environments)
 
