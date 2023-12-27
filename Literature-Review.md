@@ -1,3 +1,5 @@
+# Literature Review Contents
+
 1. [Introduction](https://github.com/CankayaUniversity/ceng-407-408-2023-2024-Binel/wiki/Literature-Review#introduction)
 
 2. [Related Technologies](https://github.com/CankayaUniversity/ceng-407-408-2023-2024-Binel/wiki/Literature-Review#related-technologies)
@@ -41,13 +43,60 @@
 5. [References](https://github.com/CankayaUniversity/ceng-407-408-2023-2024-Binel/wiki/Literature-Review#references)
 
 ***
-
 # Literature Review
 ## Introduction 
 ## Related Technologies
 ### Web Technologies
+
+In today's world, web applications hold significant importance in terms of accessibility and
+popularity. Having a web application for the BİNEL project is crucial to reaching more people
+and impacting their lives.
+
 #### Front-end Technologies
+
+Web application designs affect factors such as memorability, ease of use, and usage duration.
+Therefore, it is important for the web application developed for the BİNEL project to have a
+well-crafted design.
+During the creation of designs for web applications, the utilized technologies and their respective
+areas of use are as follows:
+* HTML (Hypertext Markup Language): It is a markup language that allows the creation of
+the structure of a website with its elements. It also facilitates the grouping of related
+elements within this structure, allowing other design technologies (CSS, JavaScript) to
+make changes and modifications [1][2].
+* CSS (Cascading Style Sheets): This language is used for coloring and sizing designs. It
+involves adjusting HTML elements with specific definitions enhancing their visual
+appeal [3][4][5].
+* JavaScript: This programming language is employed to achieve a more dynamic
+appearance of web pages. It transmits input from forms and similar fields to the
+application's backend. Before transmission, necessary adjustments are made to ensure
+proper functionality [6].
+* Bootstrap is a framework and a library designed to develop web applications using
+HTML, CSS, and JavaScript. It includes components and style templates crafted with
+these technologies. It is highly useful for creating responsive designs in web applications
+[7][8].
+
 #### Back-end Technologies
+
+A web application's unseen part, known as the backend, is fundamentally where processes such
+as data processing, management, and storage take place in the backend of the application. The
+web application planned to be created for the BİNEL project requires a backend structure to
+execute the defined functions.
+When developing web applications, utilizing frameworks supported by the programming
+languages helps contribute to the creation of a secure, fast, and efficient application with
+established rules and pre-built foundational tools.
+Examples of programming languages commonly used for backend development include PHP,
+JavaScript, Python, Java, and .NET (C#) [9].
+Here are some examples of backend frameworks:
+* Django: An open-source framework developed for the Python programming language,
+Django provides ease for developers in terms of scalability and customization. Besides
+popular Python features, it provides an admin interface for developers and administrators
+[11].
+* Laravel: Laravel is an open-source PHP framework. It provides developers with
+advanced library and API support and is often preferred for blog, e-commerce, and news
+websites. It has a structure compatible with relational databases [12].
+* ASP.NET: ASP.NET is a free, open-source framework. Preferred for real-time web
+applications, ASP.NET offers developers rich API services and microservices [13].
+
 ### Mobile Technologies
 #### Android
 #### iOS
