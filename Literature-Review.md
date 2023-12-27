@@ -1,44 +1,44 @@
-1. Introduction
+1. [Introduction](https://github.com/CankayaUniversity/ceng-407-408-2023-2024-Binel/wiki/Literature-Review#introduction)
 
-2. Related Technologies
+2. [Related Technologies](https://github.com/CankayaUniversity/ceng-407-408-2023-2024-Binel/wiki/Literature-Review#related-technologies)
 
-   2.1.  Web Technologies
+   2.1.  [Web Technologies](https://github.com/CankayaUniversity/ceng-407-408-2023-2024-Binel/wiki/Literature-Review#web-technologies)
 
-   2.1.1. Front-end Technologies
+   2.1.1. [Front-end Technologies](https://github.com/CankayaUniversity/ceng-407-408-2023-2024-Binel/wiki/Literature-Review#fronte-end-technologies)
 
-   2.1.2. Back-end Technologies
+   2.1.2. [Back-end Technologies](https://github.com/CankayaUniversity/ceng-407-408-2023-2024-Binel/wiki/Literature-Review#back-end-technologies)
 
-   2.2. Mobile Technologies
+   2.2. [Mobile Technologies](https://github.com/CankayaUniversity/ceng-407-408-2023-2024-Binel/wiki/Literature-Review#mobile-technologies)
 
-   2.2.1. Android
+   2.2.1. [Android](https://github.com/CankayaUniversity/ceng-407-408-2023-2024-Binel/wiki/Literature-Review#android)
 
-   2.2.2. iOS
+   2.2.2. [iOS](https://github.com/CankayaUniversity/ceng-407-408-2023-2024-Binel/wiki/Literature-Review#ios)
 
-   2.3. Multiplatform Technologies
+   2.3. [Multiplatform Technologies](https://github.com/CankayaUniversity/ceng-407-408-2023-2024-Binel/wiki/Literature-Review#multiplatform-technologies)
 
-   2.3.1. React
+   2.3.1. [React](https://github.com/CankayaUniversity/ceng-407-408-2023-2024-Binel/wiki/Literature-Review#react)
 
-   2.3.2. Flutter
+   2.3.2. [Flutter](https://github.com/CankayaUniversity/ceng-407-408-2023-2024-Binel/wiki/Literature-Review#flutter)
 
-   2.3.3. .NET Multi-platform App UI (MAUI)
+   2.3.3. [.NET Multi-platform App UI (MAUI)](https://github.com/CankayaUniversity/ceng-407-408-2023-2024-Binel/wiki/Literature-Review#net-multi-platform-app-ui-maui)
 
-   2.4. Database Technologies
+   2.4. [Database Technologies](https://github.com/CankayaUniversity/ceng-407-408-2023-2024-Binel/wiki/Literature-Review#database-technologies)
 
-   2.4.1. Relational Database Management Systems
+   2.4.1. [Relational Database Management Systems](https://github.com/CankayaUniversity/ceng-407-408-2023-2024-Binel/wiki/Literature-Review#relational-database-management-systems)
 
-   2.4.2. NoSQL
+   2.4.2. [NoSQL](https://github.com/CankayaUniversity/ceng-407-408-2023-2024-Binel/wiki/Literature-Review#nosql)
 
-3. Similar Projects/Systems
+3. [Similar Projects/Systems](https://github.com/CankayaUniversity/ceng-407-408-2023-2024-Binel/wiki/Literature-Review#similar-projectssystems)
 
-   3.1. Ahbap
+   3.1. [Ahbap](https://github.com/CankayaUniversity/ceng-407-408-2023-2024-Binel/wiki/Literature-Review#ahbap)
 
-   3.2. HelpKarma
+   3.2. [HelpKarma](https://github.com/CankayaUniversity/ceng-407-408-2023-2024-Binel/wiki/Literature-Review#helpkarma)
 
-   3.3. GoFundMe
+   3.3. [GoFundMe](https://github.com/CankayaUniversity/ceng-407-408-2023-2024-Binel/wiki/Literature-Review#gofundme)
 
-4. Conclusion
+4. [Conclusion](https://github.com/CankayaUniversity/ceng-407-408-2023-2024-Binel/wiki/Literature-Review#conclusion)
 
-5. References
+5. [References](https://github.com/CankayaUniversity/ceng-407-408-2023-2024-Binel/wiki/Literature-Review#references)
 
 ***
 
