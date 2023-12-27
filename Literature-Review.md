@@ -4,7 +4,7 @@
 
    2.1.  [Web Technologies](https://github.com/CankayaUniversity/ceng-407-408-2023-2024-Binel/wiki/Literature-Review#web-technologies)
 
-   2.1.1. [Front-end Technologies](https://github.com/CankayaUniversity/ceng-407-408-2023-2024-Binel/wiki/Literature-Review#fronte-end-technologies)
+   2.1.1. [Front-end Technologies](https://github.com/CankayaUniversity/ceng-407-408-2023-2024-Binel/wiki/Literature-Review#front-end-technologies)
 
    2.1.2. [Back-end Technologies](https://github.com/CankayaUniversity/ceng-407-408-2023-2024-Binel/wiki/Literature-Review#back-end-technologies)
 
