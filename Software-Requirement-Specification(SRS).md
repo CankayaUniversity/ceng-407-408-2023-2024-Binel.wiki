@@ -560,8 +560,10 @@ If the user enters the payment information incorrectly, the system informs the u
 
 
 #### Diagram: 
+![Ekran Görüntüsü (187)](https://github.com/CankayaUniversity/ceng-407-408-2023-2024-Binel/assets/124286974/1c0aef42-8ce7-42fd-aebe-0d0a94885a66)
 
-![Ekran Görüntüsü (186)](https://github.com/CankayaUniversity/ceng-407-408-2023-2024-Binel/assets/124286974/3185f763-021d-4cfe-a94c-328d5127ed64)
+
+
 
 
 
