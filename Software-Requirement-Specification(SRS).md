@@ -761,6 +761,56 @@ External Content Interaction Issue:
 * If there is an issue with the organization user's interaction with external content or a problem with the link, the system notifies the organization user with an error message.
 * The organization user is prompted to review the external content or connection and address any issues before proceeding.
 
+Diagram:
+![image](https://github.com/CankayaUniversity/ceng-407-408-2023-2024-Binel/assets/91434618/76b4af19-ce75-4688-a263-fd4ff927aa7e)
+
+
+#### Search Description & Use Case
+Use Case:
+Actors:
+Primary Actor: Visitor
+Secondary Actor: Binel Database
+
+Description:
+This use case outlines the process by which visitors, who are not logged in, can search and filter donation campaigns on the Binel web application based on keywords and color tags. The Binel Database plays a key role in retrieving and presenting the filtered campaign information for visitors.
+
+Preconditions:
+* The Binel web application is accessible and running.
+* Donation campaigns with associated color tags have been created on the Binel platform.
+
+Main Flow:
+* The visitor accesses the Binel web application without the need for authentication.
+* The visitor navigates to the campaign search and filtering section on the website.
+* The system presents options for keyword search and color tag filtering.
+* Keyword Search:
+   - The visitor enters a specific term or keyword in the search bar.
+   - The Binel Database is queried to filter and retrieve donation campaigns containing the entered keyword.
+   - If no campaigns are found, the system displays a "Campaigns Not Found" error message.
+* Color Tag Filtering:
+   - The visitor selects a specific color tag associated with the type of assistance they are interested in (e.g., blue for animal-related campaigns).
+   - The Binel Database is queried to filter and retrieve donation campaigns tagged with the selected color.
+   - If no campaigns are found, the system displays a "Campaigns Not Found" error message.
+* The visitor can combine both keyword search and color tag filtering to narrow down the campaign results.
+* The Binel Database updates the campaign list based on the applied filters.
+
+Alternative Flow:
+Invalid Input:
+* If the visitor enters an invalid keyword or selects an unsupported color tag, the system provides an error message.
+* The visitor is prompted to correct the input before reapplying the filters.
+
+Postconditions:
+* The visitor views a filtered list of donation campaigns based on their specified keyword and color tag filters.
+* The campaigns displayed comply with the applied filters.
+
+Exceptions:
+Campaigns Not Found:
+* If no campaigns are found based on the applied filters, the system displays a "Campaigns Not Found" error message.
+* The visitor is encouraged to modify their search criteria and try again.
+
+
+Diagram:
+![image](https://github.com/CankayaUniversity/ceng-407-408-2023-2024-Binel/assets/91434618/46f1f220-2fc4-41c8-bb44-1464710c485d)
+
 
 ## Other Requirements
 ### Documentation Requirements
