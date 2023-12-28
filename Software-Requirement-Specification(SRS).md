@@ -715,6 +715,53 @@ The Donate Post Sharing page provides a space for users to share certificates an
 
 
 
+
+
+
+#### Normal Post Sharing Description & Use Case
+Use Case: 
+
+Actors:
+Primary Actor: User (Organization)
+Secondary Actors: Binel System, External Social Media Platform
+
+Description:
+This use case outlines the process of an organization user creating a post on the Binel web application, incorporating text, images, and other media elements. Additionally, the user has the option to seamlessly integrate content from an external social media platform, such as a video from YouTube, into their Binel post.
+
+Preconditions:
+* The Binel web application is accessible and running.
+* The organization user has valid credentials (email address and password) for Binel.
+* The organization user is successfully logged into the Binel web application.
+
+Main Flow:
+* The organization user navigates to the Binel web application and logs in using their registered email address and password.
+* Upon successful authentication, the system grants access to the organization user's personalized dashboard.
+* Within their dashboard, the organization user selects the "Create Post" button.
+* The system presents content fields for text, images, and other media, allowing the organization user to input relevant information.
+* Simultaneously, the organization user has the option to integrate content from an external social media platform.
+* The user selects the "Add External Content" option and pastes the link or content of a video from the external platform.
+* The system validates the entered content, checking for correctness and compliance with community guidelines and platform policies.
+* If the content passes validation, the system proceeds to save the post information to the database.
+* If there are any errors in the input data, the system provides an error message indicating the issue, such as invalid format for text, images, etc.
+* In the case of external content integration, the system checks the connection to the external social media platform.
+* If the connection is unsuccessful, the system notifies the organization user with an error message related to external content interaction or link connectivity issues.
+* If there are no errors, the system saves the post information to the database and shares it on the organization user's profile page.
+
+Postconditions:
+* The organization user's post, created with text, images, and potentially integrated external content, is successfully published on the Binel web platform.
+* The post complies with community guidelines and platform policies for organization users.
+* Other users on the Binel web platform, including individual and organization users, can view, engage with, and respond to the shared post.
+
+Exceptions:
+Invalid Content Format:
+* If the organization user-provided content, such as text, images, etc., does not adhere to the required format, the system notifies the organization user with an error message.
+* The organization user is prompted to correct the format issues before proceeding.
+
+External Content Interaction Issue:
+* If there is an issue with the organization user's interaction with external content or a problem with the link, the system notifies the organization user with an error message.
+* The organization user is prompted to review the external content or connection and address any issues before proceeding.
+
+
 ## Other Requirements
 ### Documentation Requirements
 
