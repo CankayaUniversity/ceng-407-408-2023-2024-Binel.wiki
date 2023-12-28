@@ -10,7 +10,7 @@ Welcome to the ceng-407-408-2023-2024-Binel wiki!
   - [Serkan ŞAHİNOĞLU](https://github.com/Serkanjim)
 
 # Contents
-* [Literature Review](https://github.com/CankayaUniversity/ceng-407-408-2023-2024-Binel/blob/main/Literature%20Review.pdf)
+* [Literature Review](https://github.com/CankayaUniversity/ceng-407-408-2023-2024-Binel/wiki/Literature-Review)
 
 * [Project Work Plan](https://github.com/CankayaUniversity/ceng-407-408-2023-2024-Binel/blob/main/Work_Plan_B%C4%B0NEL.xlsx)
 
