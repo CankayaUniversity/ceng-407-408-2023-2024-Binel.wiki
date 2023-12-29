@@ -129,14 +129,20 @@ providing easy access to those in need, ensuring trust and transparency, and fac
 
 #### Figure 3. Screenshot of  HelpKarma application homepage
 
+
+
 ![Ekran Görüntüsü (146)](https://github.com/CankayaUniversity/ceng-407-408-2023-2024-Binel/assets/124286974/cfea9bfb-f7db-4b81-ba14-1ffc46ce2ee9)
 
 #### Figure 4. Screenshot of  sample donation information page
+
+
 
 ![Ekran Görüntüsü (147)](https://github.com/CankayaUniversity/ceng-407-408-2023-2024-Binel/assets/124286974/e71657c4-bd3c-4a4b-9825-116b74777111)
 ![Ekran Görüntüsü (149)](https://github.com/CankayaUniversity/ceng-407-408-2023-2024-Binel/assets/124286974/0aff741f-32ae-48a9-9fc5-a30a1bcbef16)
 
 #### Figure 5-6 . Screenshots  of  payment page
+
+
 
 ![Ekran Görüntüsü (150)](https://github.com/CankayaUniversity/ceng-407-408-2023-2024-Binel/assets/124286974/7b3af296-4262-4151-99ea-cb35936705f9)
 
