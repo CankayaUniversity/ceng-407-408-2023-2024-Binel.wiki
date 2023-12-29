@@ -123,7 +123,7 @@ Swift [20] programming language stands out as a modern, safe and fast language u
 ### HelpKarma
 
 The aim of this platform is to create an effective donation culture by bringing together donors and those in need. The main goals set in the project include increasing community donations,
-providing easy access to those in need, ensuring trust and transparency, and facilitating the donation process using technology. The goal of increasing community giving aims to encourage a variety of individuals, organizations and companies to donate, supported by donor incentives in different categories. In this way, it is aimed to support projects that will contribute to the general welfare of the society. 
+providing easy access to those in need, ensuring trust and transparency, and facilitating the donation process using technology. The goal of increasing community giving aims to encourage a variety of individuals, organizations and companies to donate, supported by donor incentives in different categories. In this way, it is aimed to support projects that will contribute to the general welfare of the society [42]. 
 
 ![Ekran Görüntüsü (144)](https://github.com/CankayaUniversity/ceng-407-408-2023-2024-Binel/assets/124286974/a7a5bf3f-7bb4-4693-b9c6-9afd65906484)
 
