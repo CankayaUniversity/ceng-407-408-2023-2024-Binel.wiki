@@ -103,13 +103,13 @@ Mobile technologies are one of the fundamental elements of the completion of the
 
 #### Android
 
-The Android      application development process of the BİNEL project focuses on Android Studio  , 
-a powerful integrated development environment. This official IDE is designed to enable effective development of Android applications. The strong emulator support and extensive plugin ecosystem offered by Android Studio offer developers a fast and efficient working environment. Kotlin programming language has been established as the preferred language for modern and effective development of Android applications. Kotlin's expressive and secure nature provides developers with a more effective coding experience. One of the core technologies used on the Android side of the project is Android Jetpack . This collection of libraries and tools simplifies the development process by including core components such as database management, user interface design, and more [3].
+The Android [13]  application development process of the BİNEL project focuses on Android Studio  [14] , 
+a powerful integrated development environment. This official IDE is designed to enable effective development of Android applications. The strong emulator support and extensive plugin ecosystem offered by Android Studio offer developers a fast and efficient working environment. Kotlin programming language has been established as the preferred language for modern and effective development of Android applications [15]. Kotlin's expressive and secure nature provides developers with a more effective coding experience. One of the core technologies used on the Android side of the project is Android Jetpack [16] . This collection of libraries and tools simplifies the development process by including core components such as database management, user interface design, and more.
 
 #### iOS
 
-For iOS   application development, Xcode  is used as an official IDE . This platform offers developers a comprehensive set of tools to manage debugging, interface design, and app deployment of iOS apps.
-Swift  programming language stands out as a modern, safe and fast language used in the development of iOS applications. This language, developed by Apple, encourages effective code writing on the iOS side of the project.One of the core technologies used for iOS is Cocoa Touch  . This specially designed library includes core components such as UIKit (user interface), Core Data (database management). In this way, a comprehensive mobile application experience is provided by using the basic building blocks required for the development of iOS applications in the project.
+For iOS [17] application development, Xcode [18]  is used as an official IDE [19]. This platform offers developers a comprehensive set of tools to manage debugging, interface design, and app deployment of iOS apps.
+Swift [20] programming language stands out as a modern, safe and fast language used in the development of iOS applications. This language, developed by Apple, encourages effective code writing on the iOS side of the project.One of the core technologies used for iOS is Cocoa Touch [21] . This specially designed library includes core components such as UIKit (user interface), Core Data (database management). In this way, a comprehensive mobile application experience is provided by using the basic building blocks required for the development of iOS applications in the project.
 
 ### Multiplatform Technologies
 #### React
