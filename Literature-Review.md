@@ -98,8 +98,19 @@ websites. It has a structure compatible with relational databases [12].
 applications, ASP.NET offers developers rich API services and microservices [13].
 
 ### Mobile Technologies
+
+Mobile technologies are one of the fundamental elements of the completion of the BİNEL project. The project is based on modern and powerful mobile technologies for applications for Android and iOS platforms.
+
 #### Android
+
+The Android      application development process of the BİNEL project focuses on Android Studio  , 
+a powerful integrated development environment. This official IDE is designed to enable effective development of Android applications. The strong emulator support and extensive plugin ecosystem offered by Android Studio offer developers a fast and efficient working environment. Kotlin programming language has been established as the preferred language for modern and effective development of Android applications. Kotlin's expressive and secure nature provides developers with a more effective coding experience. One of the core technologies used on the Android side of the project is Android Jetpack . This collection of libraries and tools simplifies the development process by including core components such as database management, user interface design, and more [3].
+
 #### iOS
+
+For iOS   application development, Xcode  is used as an official IDE . This platform offers developers a comprehensive set of tools to manage debugging, interface design, and app deployment of iOS apps.
+Swift  programming language stands out as a modern, safe and fast language used in the development of iOS applications. This language, developed by Apple, encourages effective code writing on the iOS side of the project.One of the core technologies used for iOS is Cocoa Touch  . This specially designed library includes core components such as UIKit (user interface), Core Data (database management). In this way, a comprehensive mobile application experience is provided by using the basic building blocks required for the development of iOS applications in the project.
+
 ### Multiplatform Technologies
 #### React
 #### Flutter
@@ -110,6 +121,36 @@ applications, ASP.NET offers developers rich API services and microservices [13]
 ## Similar Projects/Systems
 ### Ahbap
 ### HelpKarma
+
+The aim of this platform is to create an effective donation culture by bringing together donors and those in need. The main goals set in the project include increasing community donations,
+providing easy access to those in need, ensuring trust and transparency, and facilitating the donation process using technology. The goal of increasing community giving aims to encourage a variety of individuals, organizations and companies to donate, supported by donor incentives in different categories. In this way, it is aimed to support projects that will contribute to the general welfare of the society. 
+
+![Ekran Görüntüsü (144)](https://github.com/CankayaUniversity/ceng-407-408-2023-2024-Binel/assets/124286974/a7a5bf3f-7bb4-4693-b9c6-9afd65906484)
+
+#### Figure 3. Screenshot of  HelpKarma application homepage
+
+![Ekran Görüntüsü (146)](https://github.com/CankayaUniversity/ceng-407-408-2023-2024-Binel/assets/124286974/cfea9bfb-f7db-4b81-ba14-1ffc46ce2ee9)
+
+#### Figure 4. Screenshot of  sample donation information page
+
+![Ekran Görüntüsü (147)](https://github.com/CankayaUniversity/ceng-407-408-2023-2024-Binel/assets/124286974/e71657c4-bd3c-4a4b-9825-116b74777111)
+![Ekran Görüntüsü (149)](https://github.com/CankayaUniversity/ceng-407-408-2023-2024-Binel/assets/124286974/0aff741f-32ae-48a9-9fc5-a30a1bcbef16)
+
+#### Figure 5-6 . Screenshots  of  payment page
+
+![Ekran Görüntüsü (150)](https://github.com/CankayaUniversity/ceng-407-408-2023-2024-Binel/assets/124286974/7b3af296-4262-4151-99ea-cb35936705f9)
+
+#### Figure 7. Screenshot of  information page
+
+
+
+
+
+
+
+
+
+
 ### GoFundMe
 ## Conclusion
 ## References
