@@ -116,8 +116,60 @@ Swift [20] programming language stands out as a modern, safe and fast language u
 #### Flutter
 #### .NET Multi-platform App UI (MAUI)
 ### Database Technologies
+
+Relational Databases: SQL-based databases that store data using table structures. Examples include MySQL, PostgreSQL, Oracle, Microsoft SQL Server.
+
+NoSQL Databases: These are non-relational databases with flexible schemas and different data structures. There are various types such as document-based (MongoDB), column-based (Cassandra), key-value-based (Redis).
+
+
 #### Relational Database Management Systems
+Relational databases are a type of database that stores and manages data using a standard language called SQL (Structured Query Language). Its main features are:
+
+Table Structure: Data is stored in tables. Each table represents a specific type of data (for example, users, orders).
+
+Relationships: Relationships can be established between different tables. These relationships are usually determined using a unique key (primary key). For example, a user may have an order. This relationship can be established between the user's ID and the order's user ID.
+
+SQL Usage: Accessing, editing, adding or deleting data is generally done using the SQL language. SQL is a widely used language to access and manipulate data in such databases.
+
+ACID Compliance: Relational databases comply with ACID (Atomicity, Consistency, Isolation, Durability) principles. This ensures the reliability and data integrity of the database. For example, successful completion of transactions, protection of data integrity, etc.
+
+Data Normalization: Relational databases often organize data using a process called data normalization. This ensures that data is stored consistently and effectively.
+
+Relational databases are widely preferred due to their wide usage and the prevalence of their standard language, SQL. These types of databases are used in many areas, from corporate applications to websites, from financial systems to e-commerce platforms.
+
+MSSQL
+Microsoft SQL Server (MSSQL) is a database system utilized for storing data in websites or software applications. For instance, in a blog, various data such as articles, comments, user information, among others, can be stored using MSSQL. It stands as the most commonly used database type on Windows-based servers and within various programming languages. Despite not being free, MSSQL is favored due to its provision of advanced and standout features to users.
+
+What is MSSQL used for?
+MSSQL serves as the database backbone for websites and web software built using the .NET or ASP programming languages within the Windows environment. Connecting to and managing operations on an MS SQL database is notably more straightforward compared to several other programming languages.
+SQL Server Management, a creation of Microsoft, functions as a database editor facilitating a wide array of data operations—such as editing, reporting, and analysis—through the utilization of T-SQL commands. These tools enable users to not only establish an MSSQL database but also craft its structure and configure essential settings, essentially engaging in the intricate process of database design.
+
+What is T-SQL (Transact-SQL)?
+ T-SQL, known as Transact-SQL, serves as the query language utilized to execute various operations—such as adding, modifying, querying, or deleting data—within the MS SQL Server database. While not a standalone programming language, it functions as a sub-language resembling programming constructs. This language structure bears similarity in other databases as well; for instance, in databases like MySQL and Oracle, you can perform queries using a comparable syntax.
+
+
+-PostgreSQL
+PostgreSQL is a powerful, enterprise-level open-source relational database. It allows the use of both relational SQL and non-relational JSON data and queries. PostgreSQL is backed by a robust community. It's an extremely reliable database management system that offers excellent support, security, and accuracy. Several mobile and web applications utilize PostgreSQL as their default database. Many geospatial and analytic solutions also benefit from PostgreSQL. The latest version is PostgreSQL 15.
+
+GENERAL FEATURES
+"PostgreSQL's popularity is largely due to its features. The database assists in application development while maintaining data integrity, enabling administrators to create robust, error-resistant environments. It's versatile across various platforms and supports all common programming languages. We'll see the full list later. The database also offers an advanced locking system and supports concurrency control with various versions. The PostgreSQL database server also possesses mature server-side programming functionalities. It complies with the ANSI SQL specification and fully supports client-server network architecture. Furthermore, PostgreSQL provides high availability and a backup server. It's ANSI-SQL2008 compliant and object-oriented. Its ability to connect to other data warehouses, like NoSQL, as a unified center for multilingual systems, is enabled by the database's JSON support. Information within a database cluster is always managed by a PostgreSQL instance. The database cluster is a group of records held in the same location on the file system.
+ How PostgreSQL differs from SQL 
+We've seen that PostgreSQL supports the latest versions of SQL. But how exactly do they differ? Oracle Corporation owns MySQL, which has various premium versions requiring payment from users. In contrast, PostgreSQL is a free and open-source database. Unlike PostgreSQL, MySQL is fully ACID compliant only when used with NDB and InnoDB Cluster Collection engines. In scenarios like OLAP and OLTP applications, where read performance is the key factor, MySQL performs well. However, PostgreSQL's performance is optimal for applications requiring complex query processing. MySQL tends to struggle with challenging business intelligence projects, whereas PostgreSQL excels in analytical and storage applications."
+
+
 #### NoSQL
+
+"NoSQL is a database technology that easily stores data in flexible, scalable schemas. For decades, the dominant data model in application development stored data in tables comprising rows and columns, known as the relational data model. Structured Query Language (SQL) was used to create and manipulate these relational tables. The significant adoption and use of other flexible data models began in the mid to late 2000s, leading to the term NoSQL, distinguishing these new database and data model classes from others. 
+What are the advantages of NoSQL databases? 
+Modern applications face various challenges that can be addressed by NoSQL databases. For instance, applications handle large volumes of data from diverse sources like social media, smart sensors, and third-party databases. Not all this varied data fits perfectly into the relational model. Implementing table structures can lead to issues like redundancy, data replication, and performance problems at a large scale. NoSQL databases are specifically designed for non-relational data models and offer flexible schemas for building modern applications. They have gained broad acceptance due to their ease of development at scale, functionality, and performance. The benefits of NoSQL databases are listed below.
+Flexibility 
+NoSQL databases are known for their adaptable schemas, facilitating quicker and iterative software development. Their versatility in handling semi-structured and unstructured data renders them well-suited for various data models. 
+Scalability 
+The design of NoSQL databases focuses on scalability through the expansion of distributed hardware clusters rather than relying on costly and robust servers. In certain cases, cloud providers handle this scaling as a seamlessly managed service in the background.
+High Performance
+NoSQL databases are finely tuned for specific data models and access methods, delivering superior performance in comparison to executing analogous functions within relational databases. Furthermore, these databases present robust APIs and tailored data types meticulously crafted to suit each relevant data model, contributing significantly to their overall functionality.
+
+
 ## Similar Projects/Systems
 ### Ahbap
 ### HelpKarma
@@ -158,6 +210,24 @@ providing easy access to those in need, ensuring trust and transparency, and fac
 
 
 ### GoFundMe
+
+GoFundMe is an online platform designed for individuals and groups aiming to raise money for various purposes. This platform allows users to launch fundraising campaigns for personal goals, community projects, or urgent needs and receive donations from supporters. For instance, an individual can start a campaign to cover their healthcare expenses, while someone affected by a disaster or in urgent need can organize a campaign for immediate assistance. Similarly, a school or community can fundraise for specific purposes like educational programs or community projects. GoFundMe enables users to create, promote, and gather donations for their campaigns through social media or other communication channels. Donors can contribute to the campaigns they choose, and the funds raised through this platform are typically directed toward a specific purpose. This platform fosters a culture of social support and solidarity by facilitating people in helping each other, supporting communities, and coming together to meet various needs.
+
+![godundme1](https://github.com/CankayaUniversity/ceng-407-408-2023-2024-Binel/assets/147702095/404e2970-f6b0-4e20-a9e4-b9f9977c98bd)
+
+#### Figure 8. Screenshot of  information page
+
+![gofundme2](https://github.com/CankayaUniversity/ceng-407-408-2023-2024-Binel/assets/147702095/305aca33-3421-4efd-ae0c-56d8dcbed54f)
+
+#### Figure 9. Screenshot of  information page
+![gofundme3](https://github.com/CankayaUniversity/ceng-407-408-2023-2024-Binel/assets/147702095/3b113f9d-009b-45d4-bbd2-cc071b105e4d)
+
+
+#### Figure 10. Screenshot of  information page
+
+
+
+
 ## Conclusion
 ## References
 [1] Wikipedia Contributors, “HTML,” Wikipedia, Nov. 27, 2018.
