@@ -114,9 +114,13 @@ These wireframes and user interaction details emphasize Binel's commitment to cr
 
 ### Mockups or sketches of the user interface
 #### Homepage
+![Homepage](https://github.com/CankayaUniversity/ceng-407-408-2023-2024-Binel/blob/main/home.png)
 #### Register Page
+![Register Page](https://github.com/CankayaUniversity/ceng-407-408-2023-2024-Binel/blob/main/register.png)
 #### Sign Page 
+![Sign Page](https://github.com/CankayaUniversity/ceng-407-408-2023-2024-Binel/blob/main/sign.png)
 #### Payment Page 
+![Payment Page](https://github.com/CankayaUniversity/ceng-407-408-2023-2024-Binel/blob/main/payment.png)
  
 ## Data Management
 
