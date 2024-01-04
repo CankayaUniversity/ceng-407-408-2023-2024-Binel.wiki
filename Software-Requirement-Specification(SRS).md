@@ -40,7 +40,7 @@
 
      4.3 [Usability Requirements](https://github.com/CankayaUniversity/ceng-407-408-2023-2024-Binel/wiki/Software-Requirement-Specification(SRS)#Usability-Requirements)
 
-     4.4 [Reliability and Availability Requirements](https://github.com/CankayaUniversity/ceng-407-408-2023-2024-Binel/wiki/Software-Requirement-Specification(SRS)#Reliability and Availability-Requirements)
+     4.4 [Usability Requirements](https://github.com/CankayaUniversity/ceng-407-408-2023-2024-Binel/wiki/Software-Requirement-Specification(SRS)#Usability-Requirements)
 
 
 5. [System Models](https://github.com/CankayaUniversity/ceng-407-408-2023-2024-Binel/wiki/Software-Requirement-Specification(SRS)#System-Models)
