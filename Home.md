@@ -16,6 +16,6 @@ Welcome to the ceng-407-408-2023-2024-Binel wiki!
 
 * [Software Requirement Specification (SRS)](https://github.com/CankayaUniversity/ceng-407-408-2023-2024-Binel/wiki/Software-Requirement-Specification(SRS))
 
-* Software Design Document (SDD)
+* [Software Design Document (SDD)](https://github.com/CankayaUniversity/ceng-407-408-2023-2024-Binel/wiki/Software-Design-Document(SDD))
 
 * Project Report-Ceng407
