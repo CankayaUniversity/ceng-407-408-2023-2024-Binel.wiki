@@ -929,4 +929,7 @@ Binel incorporates ethical considerations into its operations, ensuring the resp
 
 
 ## Appendices
+
+https://medium.com/atdijital/agile-%C3%A7evik-proje-y%C3%B6netimi-nedir-f07eaf0b172c
+
 ***
