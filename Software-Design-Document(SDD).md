@@ -1,10 +1,10 @@
 1.[Introduction](https://github.com/CankayaUniversity/ceng-407-408-2023-2024-Binel/wiki/Software-Design-Document(SDD)#introduction)
 
-     1.1 [Purpose](https://github.com/CankayaUniversity/ceng-407-408-2023-2024-Binel/wiki/Software-Design-Document(SDD)#Purpose)
+    1.1 [Purpose](https://github.com/CankayaUniversity/ceng-407-408-2023-2024-Binel/wiki/Software-Design-Document(SDD)#Purpose)
 
-     1.2 [Scope](https://github.com/CankayaUniversity/ceng-407-408-2023-2024-Binel/wiki/Software-Design-Document(SDD)#Scope)
+    1.2 [Scope](https://github.com/CankayaUniversity/ceng-407-408-2023-2024-Binel/wiki/Software-Design-Document(SDD)#Scope)
 
-     1.3 [Overview Of The Software Architecture](https://github.com/CankayaUniversity/ceng-407-408-2023-2024-Binel/wiki/Software-Design-Document(SDD)#Overview-Of-The-Software-Architecture)
+    1.3 [Overview Of The Software Architecture](https://github.com/CankayaUniversity/ceng-407-408-2023-2024-Binel/wiki/Software-Design-Document(SDD)#Overview-Of-The-Software-Architecture)
 
 2. [Architectural Design](https://github.com/CankayaUniversity/ceng-407-408-2023-2024-Binel/wiki/Software-Design-Document(SDD)#Architectural-Design)
 
