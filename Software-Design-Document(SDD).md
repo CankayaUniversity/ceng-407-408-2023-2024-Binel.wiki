@@ -81,10 +81,94 @@ BİNEL's software architecture includes basic modules such as user accounts mana
 ## Detailed Design
 ## User Interface Design
 ### Wireframes
+Wireframes serve as visual blueprints, illustrating the essence of Binel's user interface:
+#### Home Page Wireframe:
+The Home Page wireframe emphasizes the presence of organization posts, displaying updates, community initiatives, and projects. User engagement is facilitated through likes and the ability to explore organization profiles.
+ 
+#### Organization Profile Wireframe:
+The Organization Profile wireframe showcases key details about the organization, including its mission, recent projects, and the impact of donations. Users can engage by liking posts and exploring donation histories.
+ 
+#### Donation Interface Wireframe:
+The Donation Interface wireframe provides a user-friendly experience, allowing individuals to select donation amounts, choose a recipient organization, and include a personalized message during the donation process.
+ 
 ### User Interaction
+ 
+User interactions on Binel are carefully crafted to align with the platform's unique characteristics:
+ 
+#### Home Page Interaction:
+Users can explore the Home Page featuring organization posts. Interaction is limited to liking posts and exploring organization profiles for a focused and purposeful experience.
+ 
+#### Organization Profile Exploration:
+Users can delve into organization profiles, gaining insights into their activities and impact. Interaction includes liking posts and exploring donation histories for transparency and connection.
+ 
+#### Donation Process with Messaging:
+During the donation process, users have the option to include a personalized message. This feature allows individuals to express their support, share thoughts, or convey specific intentions related to their donation.
+ 
+#### User Profile Engagement:
+Users' profiles primarily showcase their engagement with organization posts and donations. While limited in functionality, the interface encourages users to participate in the community through likes and support.
+ 
+#### Applying Color Filters:
+Users have the capability to engage with color filters directly on the Home Page, enabling them to select specific colors to filter posts according to distinct aid categories. Each color serves as a visual indicator, representing a unique aid category and offering users an immediate visual cue about the nature of the assistance associated with each post. This empowering feature allows users to concentrate on the types of assistance that resonate with their interests, providing a customized and visually intuitive browsing experience.
+ 
+These wireframes and user interaction details emphasize Binel's commitment to creating a purposeful platform, where organization profiles take center stage, and users can express their support through both financial contributions and meaningful messages.
+
+### Mockups or sketches of the user interface
+#### Homepage
+#### Register Page
+#### Sign Page 
+#### Payment Page 
+ 
 ## Data Management
+
+Effective data management lies at the core of Binel's functionality, ensuring secure storage and seamless information processing. This section outlines the strategies employed for data storage and management.
+
 ### Data Storage
+
+Binel adopts a comprehensive approach to data storage, ensuring the accessibility and reliability of stored information. Key aspects include:
+
+User Profiles and Engagement Data:
+
+Stored in a relational database, facilitating efficient retrieval and management. Includes user profiles, engagement metrics, and donation histories.
+
+Organization Information:
+Maintained in a dedicated database, encompassing details about organizations, missions, and project impacts.Supports the creation of detailed organization profiles visible to users.
+
+Campaign and Post Data:
+Centralized storage for streamlined content sharing. Enables efficient retrieval for users to interact with posts, campaigns, and donation processes.
+
 ### Data Security
+
+Security measures implemented by Binel are designed to safeguard user and organizational data, ensuring a trustworthy platform:
+
+Secure Data Transmission:
+
+Utilizes the HTTPS protocol for secure data transmission, safeguarding user information during interactions.
+
+Access Controls:
+
+Implements strict access controls to restrict sensitive data access to authorized personnel only.
+
+Data Encryption:
+
+Incorporates robust encryption algorithms to secure stored data, providing an additional layer of protection against unauthorized access.
+
+Regular Security Audits:
+
+Conducts periodic security audits to proactively identify and address potential vulnerabilities.
+
+User Authentication:
+
+Implements robust user authentication mechanisms to verify and protect user identities.
+
+Incident Response Plan:
+
+Maintains a comprehensive incident response plan to promptly address and mitigate any security breaches.
+
+Third-Party API Security:
+
+Ensures the security of integrated third-party APIs through continuous monitoring. Through these meticulous data storage and security measures, Binel aims to instill confidence in users, fostering a secure and reliable environment for social cooperation and assistance.
+
+
 ## System Integration
 ### Integration Plan
 
