@@ -87,28 +87,41 @@ BİNEL's software architecture includes basic modules such as user accounts mana
 ### Data Security
 ## System Integration
 ### Integration Plan
+
 Integration Overview The "Binel" project encompasses three primary user types: Admin, Donor, and Organization. In addition to these, the project includes the integration of the "Post Module" and the "Latest Posts Page." 
 
-Integration Sequence Basic Module Integration:
+**Integration Sequence Basic Module Integration:**
+
 * User Registration and Login: Integration of registration and login processes using email and phone numbers. 
-* >Two-Factor Authentication: Integration of a two-factor authentication module for secure user login.
+* Two-Factor Authentication: Integration of a two-factor authentication module for secure user login.
  
-Donor Module Integration: 
+**Donor Module Integration: **
+
 * Donation Process: Integration to enable donors to make contributions. 
 * Security Code Verification: Integration of a module to verify security codes during login and registration.
- Organization Module Integration: 
+
+** Organization Module Integration: **
+
 * Organization Profiles and Information: Integration to allow organizations to create and update their profiles. 
 * Donation Requests: Integration to enable organizations to create donation requests. 
-Post Module Integration: 
+
+**Post Module Integration: **
+
 * Organization Posts: Integration to allow organizations to share posts on the platform. 
 * User Comments: Integration to enable users to comment on posts. 
-Latest Posts Page Integration: 
+
+**Latest Posts Page Integration: **
+
 * User News Feed: Integration of a news feed where users can view the latest posts. 
 * User Interactions: Integration to allow users to interact with posts and comments. 
-Rollback Plan Backup:
+
+**Rollback Plan Backup:**
+
 * Regular system backups before each integration stage. 
 * Rollback Procedure: Creation of a rollback procedure to revert the system to the last successful integration point in case of issues.
- Integration Milestones;
+
+** Integration Milestones;**
+
 * Post Module Integration 
 * Latest Posts Page Integration 
 * Full System Integration 
