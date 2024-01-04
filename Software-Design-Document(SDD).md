@@ -96,16 +96,34 @@ Regular monitoring and testing processes are planned to quickly detect and corre
 
  #### Security Updates:
 Security is a critical factor for BİNEL. Therefore, regular security updates will be made to close vulnerabilities and protect against new threats. These updates will be implemented at both the software and infrastructure level.
-8.1.3. Performance Improvements:
+ ####  Performance Improvements:
 In order to increase BİNEL's performance, performance evaluations will be made on the system regularly and improvements will be made when necessary. This aims to optimize user experience and speed up system responses.
-8.1.4. Backup and Recovery:
+
+ ####  Backup and Recovery:
 BİNEL's databases and important system components will be backed up at regular intervals and these backups will be stored in a secure environment. In this way, a fast recovery process is ensured in case of possible data loss.
-8.1.5. User Feedback:
+
+ ####  User Feedback:
 Feedback provided by users will be evaluated regularly and necessary improvements will be made in the system based on this feedback. It is aimed to increase user satisfaction and constantly improve the user experience.
 
 
 
-
-
 ### Support Procedures
+
+#### User Support Center:
+BİNEL will create a user support center to provide help and support to users. This center will serve as a contact point for users to report problems they encounter, receive solution suggestions, and submit questions regarding general platform usage.
+
+#### Online Help Resources:
+BİNEL will provide online help resources so that users can solve their own problems. These resources will include user guides, frequently asked questions (FAQ), video tutorials and knowledge bases on the platform.
+
+#### Live Support and Communication Channels:
+In emergencies or more complex issues, users will have access to a support line or chat platform where they can communicate live with the BİNEL support team. This aims to provide users with quick solutions and interactive support.
+
+
+#### Feedback Gathering and Improvement:
+Feedback from users will be collected regularly and support procedures and the overall performance of the platform will be continuously improved based on this feedback. This feedback will be evaluated and necessary actions will be taken to increase user satisfaction and experience.
+
+#### Training and Information Programs:
+Regular training and information programs will be organized so that users can use the platform more effectively. These programs aim to enable users to learn new features, understand effective usage practices, and make the most of the platform.
+
+
 ## Conclusion
