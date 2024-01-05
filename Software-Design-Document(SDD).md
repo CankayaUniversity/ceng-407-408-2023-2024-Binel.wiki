@@ -11,13 +11,10 @@
 
 2. [Architectural Design](https://github.com/CankayaUniversity/ceng-407-408-2023-2024-Binel/wiki/Software-Design-Document(SDD)#Architectural-Design)
 
-     2.1 [System Architecture](https://github.com/CankayaUniversity/ceng-407-408-2023-2024-Binel/wiki/Software-Design-Document(SDD)#System-Architecture)
+     2.1 [System Activity Diagram](https://github.com/CankayaUniversity/ceng-407-408-2023-2024-Binel/wiki/Software-Design-Document(SDD)#System-Activity-Diagram)
 
-     2.2 [Component Diagram](https://github.com/CankayaUniversity/ceng-407-408-2023-2024-Binel/wiki/Software-Design-Document(SDD)#Component-Diagram)
+     2.2 [Class Diagram](https://github.com/CankayaUniversity/ceng-407-408-2023-2024-Binel/wiki/Software-Design-Document(SDD)#Class-Diagram)
 
-     2.3 [Data Flow Diagram](https://github.com/CankayaUniversity/ceng-407-408-2023-2024-Binel/wiki/Software-Design-Document(SDD)#Data-Flow-Diagram)
-
-     2.4 [Database Design](https://github.com/CankayaUniversity/ceng-407-408-2023-2024-Binel/wiki/Software-Design-Document(SDD)#Database-Design)
 
 3. [User Interface Design](https://github.com/CankayaUniversity/ceng-407-408-2023-2024-Binel/wiki/Software-Design-Document(SDD)#User-Interface-Design)
 
@@ -70,12 +67,13 @@ The scope of the BİNEL project draws the general framework of a platform design
 BİNEL's software architecture includes basic modules such as user accounts management, donation transactions, database management, security measures, and user interface. User accounts management allows users to register, log in and manage their profiles on the platform. Donation processes manage the process by which users donate and create fundraisers. Database management ensures that data in the system is stored safely and effectively. Security measures ensure the protection of user information, secure connections and data integrity. The user interface enables users to use the platform in an interactive way. BİNEL's software architecture aims to provide users with a reliable, user-friendly and interactive help platform by working in harmony with these basic components.
 
 ## Architectural Design
-### System Architecture
-### Component Diagram
-### Data Flow Diagram
-### Database Design
-## Detailed Design
-## User Interface Design
+### System Activity Diagram
+![Untitled Workspace - Copy](https://github.com/CankayaUniversity/ceng-407-408-2023-2024-Binel/assets/91434618/c13e7d29-2188-402d-a872-9728714d1506)
+
+### Class Diagram
+![UML class](https://github.com/CankayaUniversity/ceng-407-408-2023-2024-Binel/assets/91434618/8fc0e0cc-59d8-46a6-9517-e6922ef56dfe)
+
+
 ### Wireframes
 Wireframes serve as visual blueprints, illustrating the essence of Binel's user interface:
 #### Home Page Wireframe:
