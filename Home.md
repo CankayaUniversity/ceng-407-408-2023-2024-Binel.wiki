@@ -19,3 +19,5 @@ Welcome to the ceng-407-408-2023-2024-Binel wiki!
 * [Software Design Document (SDD)](https://github.com/CankayaUniversity/ceng-407-408-2023-2024-Binel/wiki/Software-Design-Document(SDD))
 
 * [Project Report-Ceng407](https://github.com/CankayaUniversity/ceng-407-408-2023-2024-Binel/blob/main/CENG-407%20Project%20Report.pdf)
+
+* [Project Poster](https://github.com/CankayaUniversity/ceng-407-408-2023-2024-Binel/blob/main/Project_Poster.pdf)
