@@ -1,5 +1,3 @@
-# User Manual
-
 ## Login.cshtml (Users)
 This page allows users to log into the system. Users need to enter their username and password.
 
