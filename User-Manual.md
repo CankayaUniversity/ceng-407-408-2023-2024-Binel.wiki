@@ -1,7 +1,7 @@
 ## Login Page
 This page allows users to log into the system. Users need to enter their username and password.
 
-[Login Page](https://github.com/CankayaUniversity/ceng-407-408-2023-2024-Binel/blob/main/User%20Manuel%20ScreenShots/login.png)
+![Login Page]((https://github.com/CankayaUniversity/ceng-407-408-2023-2024-Binel/blob/main/User%20Manuel%20ScreenShots/login.png))
 
 ## Register Page
 This page enables new users to register on the system. Users fill in their information to create an account.
