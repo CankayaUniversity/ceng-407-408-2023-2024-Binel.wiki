@@ -1,46 +1,94 @@
-# [INTRODUCTION](https://github.com/CankayaUniversity/ceng-407-408-2023-2024-Binel/wiki/Test-Plan&Results#introduction)
-## [Version Control](https://github.com/CankayaUniversity/ceng-407-408-2023-2024-Binel/wiki/Test-Plan&Results#version-control)
-## [Overview](https://github.com/CankayaUniversity/ceng-407-408-2023-2024-Binel/wiki/Test-Plan&Results#overview)
-## [Scope](https://github.com/CankayaUniversity/ceng-407-408-2023-2024-Binel/wiki/Test-Plan&Results#scope)
-## [Terminology](https://github.com/CankayaUniversity/ceng-407-408-2023-2024-Binel/wiki/Test-Plan&Results#terminology)
-# [FEATURES TO BE TESTED](https://github.com/CankayaUniversity/ceng-407-408-2023-2024-Binel/wiki/Test-Plan&Results#features-to-be-tested)
-## [Login (LG)](https://github.com/CankayaUniversity/ceng-407-408-2023-2024-Binel/wiki/Test-Plan&Results#login-lg)
-## [Register (RE)](https://github.com/CankayaUniversity/ceng-407-408-2023-2024-Binel/wiki/Test-Plan&Results#register-re)
-## [Donate (DT)](https://github.com/CankayaUniversity/ceng-407-408-2023-2024-Binel/wiki/Test-Plan&Results#donate-dt)
-## [Organization Profile (OP)](https://github.com/CankayaUniversity/ceng-407-408-2023-2024-Binel/wiki/Test-Plan&Results#organization-profile-op)
-## [Profile Editing (PE)](https://github.com/CankayaUniversity/ceng-407-408-2023-2024-Binel/wiki/Test-Plan&Results#profile-editing-pe)
-# [FEATURES NOT TO BE TESTED](https://github.com/CankayaUniversity/ceng-407-408-2023-2024-Binel/wiki/Test-Plan&Results#features-not-to-be-tested)
-# [ITEM PASS/FAIL CRITERIA](https://github.com/CankayaUniversity/ceng-407-408-2023-2024-Binel/wiki/Test-Plan&Results#item-passfail-criteria)
-## [Exit Criteria](https://github.com/CankayaUniversity/ceng-407-408-2023-2024-Binel/wiki/Test-Plan&Results#exit-criteria)
-# [REFERENCES](https://github.com/CankayaUniversity/ceng-407-408-2023-2024-Binel/wiki/Test-Plan&Results#references)
-# [TEST DESIGN SPECIFICATIONS](https://github.com/CankayaUniversity/ceng-407-408-2023-2024-Binel/wiki/Test-Plan&Results#test-design-specifications)
-## [Login (LG)](https://github.com/CankayaUniversity/ceng-407-408-2023-2024-Binel/wiki/Test-Plan&Results#login-lg-1)
-### [Subfeatures to be tested](https://github.com/CankayaUniversity/ceng-407-408-2023-2024-Binel/wiki/Test-Plan&Results#subfeatures-to-be-tested)
-### [Test Cases](https://github.com/CankayaUniversity/ceng-407-408-2023-2024-Binel/wiki/Test-Plan&Results#test-cases)
-## [Register (RG)](https://github.com/CankayaUniversity/ceng-407-408-2023-2024-Binel/wiki/Test-Plan&Results#register-rg)
-## [Donate (DT)](https://github.com/CankayaUniversity/ceng-407-408-2023-2024-Binel/wiki/Test-Plan&Results#donate-dt-1)
-### [Subfeatures to be tested](https://github.com/CankayaUniversity/ceng-407-408-2023-2024-Binel/wiki/Test-Plan&Results#subfeatures-to-be-tested-1)
-### [Test Cases](https://github.com/CankayaUniversity/ceng-407-408-2023-2024-Binel/wiki/Test-Plan&Results#test-cases-1)
-## [Organization Profile (OP)](https://github.com/CankayaUniversity/ceng-407-408-2023-2024-Binel/wiki/Test-Plan&Results#organization-profile-op-1)
-### [Subfeatures to be tested](https://github.com/CankayaUniversity/ceng-407-408-2023-2024-Binel/wiki/Test-Plan&Results#subfeatures-to-be-tested-2)
-### [Test Cases](https://github.com/CankayaUniversity/ceng-407-408-2023-2024-Binel/wiki/Test-Plan&Results#test-cases-2)
-## [Profile Editing (PE)](https://github.com/CankayaUniversity/ceng-407-408-2023-2024-Binel/wiki/Test-Plan&Results#profile-editing-pe-1)
-### [Subfeatures to be tested](https://github.com/CankayaUniversity/ceng-407-408-2023-2024-Binel/wiki/Test-Plan&Results#subfeatures-to-be-tested-3)
-### [Test Cases](https://github.com/CankayaUniversity/ceng-407-408-2023-2024-Binel/wiki/Test-Plan&Results#test-cases-3)
-# [Detailed Test Cases](https://github.com/CankayaUniversity/ceng-407-408-2023-2024-Binel/wiki/Test-Plan&Results#detailed-test-cases)
-## [LG.CP.01](https://github.com/CankayaUniversity/ceng-407-408-2023-2024-Binel/wiki/Test-Plan&Results#lgcp01)
-## [LG.IN.01](https://github.com/CankayaUniversity/ceng-407-408-2023-2024-Binel/wiki/Test-Plan&Results#lgin01)
-## [RG.01](https://github.com/CankayaUniversity/ceng-407-408-2023-2024-Binel/wiki/Test-Plan&Results#rg01)
-## [DT.DN.01](https://github.com/CankayaUniversity/ceng-407-408-2023-2024-Binel/wiki/Test-Plan&Results#dtdn01)
-## [DT.DN.02](https://github.com/CankayaUniversity/ceng-407-408-2023-2024-Binel/wiki/Test-Plan&Results#dtdn02)
-## [OP.VP.01](https://github.com/CankayaUniversity/ceng-407-408-2023-2024-Binel/wiki/Test-Plan&Results#opvp01)
-## [OP.UP.01](https://github.com/CankayaUniversity/ceng-407-408-2023-2024-Binel/wiki/Test-Plan&Results#opup01)
-## [PE.NSU.01](https://github.com/CankayaUniversity/ceng-407-408-2023-2024-Binel/wiki/Test-Plan&Results#pensu01)
-## [PE.EAU.01](https://github.com/CankayaUniversity/ceng-407-408-2023-2024-Binel/wiki/Test-Plan&Results#peeau01)
-## [PE.PIU.01](https://github.com/CankayaUniversity/ceng-407-408-2023-2024-Binel/wiki/Test-Plan&Results#pepiu01)
-## [FD.DP.01](https://github.com/CankayaUniversity/ceng-407-408-2023-2024-Binel/wiki/Test-Plan&Results#fdp01)
-## [FD.SB.01](https://github.com/CankayaUniversity/ceng-407-408-2023-2024-Binel/wiki/Test-Plan&Results#fdsb01)
-## [FD.NT.01](https://github.com/CankayaUniversity/ceng-407-408-2023-2024-Binel/wiki/Test-Plan&Results#fdnt01)
-# [Test Results](https://github.com/CankayaUniversity/ceng-407-408-2023-2024-Binel/wiki/Test-Plan&Results#test-results)
-## [Individual Test Results for User Operations](https://github.com/CankayaUniversity/ceng-407-408-2023-2024-Binel/wiki/Test-Plan&Results#individual-test-results-for-user-operations)
-## [Summary of Test Results](https://github.com/CankayaUniversity/ceng-407-408-2023-2024-Binel/wiki/Test-Plan&Results#summary-of-test-results)
+1. [INTRODUCTION](https://github.com/CankayaUniversity/ceng-407-408-2023-2024-Binel/wiki/Test-Plan&Results#introduction)
+   1.1. [Overview](https://github.com/CankayaUniversity/ceng-407-408-2023-2024-Binel/wiki/Test-Plan&Results#overview)
+   1.2. [Scope](https://github.com/CankayaUniversity/ceng-407-408-2023-2024-Binel/wiki/Test-Plan&Results#scope)
+   1.3. [Terminology](https://github.com/CankayaUniversity/ceng-407-408-2023-2024-Binel/wiki/Test-Plan&Results#terminology)
+   1.4. [Version Control](https://github.com/CankayaUniversity/ceng-407-408-2023-2024-Binel/wiki/Test-Plan&Results#version-control)
+2. [FEATURES TO BE TESTED](https://github.com/CankayaUniversity/ceng-407-408-2023-2024-Binel/wiki/Test-Plan&Results#features-to-be-tested)
+   2.1. [Login (LG)](https://github.com/CankayaUniversity/ceng-407-408-2023-2024-Binel/wiki/Test-Plan&Results#login-lg)
+   2.2. [Register (RE)](https://github.com/CankayaUniversity/ceng-407-408-2023-2024-Binel/wiki/Test-Plan&Results#register-re)
+   2.3. [Donate (DT)](https://github.com/CankayaUniversity/ceng-407-408-2023-2024-Binel/wiki/Test-Plan&Results#donate-dt)
+   2.4. [Organization Profile (OP)](https://github.com/CankayaUniversity/ceng-407-408-2023-2024-Binel/wiki/Test-Plan&Results#organization-profile-op)
+   2.5. [Profile Editing (PE)](https://github.com/CankayaUniversity/ceng-407-408-2023-2024-Binel/wiki/Test-Plan&Results#profile-editing-pe)
+3. [FEATURES NOT TO BE TESTED](https://github.com/CankayaUniversity/ceng-407-408-2023-2024-Binel/wiki/Test-Plan&Results#features-not-to-be-tested)
+4. [ITEM PASS/FAIL CRITERIA](https://github.com/CankayaUniversity/ceng-407-408-2023-2024-Binel/wiki/Test-Plan&Results#item-passfail-criteria)
+   4.1. [Exit Criteria](https://github.com/CankayaUniversity/ceng-407-408-2023-2024-Binel/wiki/Test-Plan&Results#exit-criteria)
+5. [REFERENCES](https://github.com/CankayaUniversity/ceng-407-408-2023-2024-Binel/wiki/Test-Plan&Results#references)
+6. [TEST DESIGN SPECIFICATIONS](https://github.com/CankayaUniversity/ceng-407-408-2023-2024-Binel/wiki/Test-Plan&Results#test-design-specifications)
+   6.1. [Login (LG)](https://github.com/CankayaUniversity/ceng-407-408-2023-2024-Binel/wiki/Test-Plan&Results#login-lg)
+      6.1.1. [Subfeatures to be tested](https://github.com/CankayaUniversity/ceng-407-408-2023-2024-Binel/wiki/Test-Plan&Results#subfeatures-to-be-tested)
+      6.1.2. [Test Cases](https://github.com/CankayaUniversity/ceng-407-408-2023-2024-Binel/wiki/Test-Plan&Results#test-cases)
+   6.2. [Register (RG)](https://github.com/CankayaUniversity/ceng-407-408-2023-2024-Binel/wiki/Test-Plan&Results#register-re)
+   6.3. [Donate (DT)](https://github.com/CankayaUniversity/ceng-407-408-2023-2024-Binel/wiki/Test-Plan&Results#donate-dt)
+      6.3.1. [Subfeatures to be tested](https://github.com/CankayaUniversity/ceng-407-408-2023-2024-Binel/wiki/Test-Plan&Results#subfeatures-to-be-tested)
+      6.3.2. [Test Cases](https://github.com/CankayaUniversity/ceng-407-408-2023-2024-Binel/wiki/Test-Plan&Results#test-cases)
+   6.4. [Organization Profile (OP)](https://github.com/CankayaUniversity/ceng-407-408-2023-2024-Binel/wiki/Test-Plan&Results#organization-profile-op)
+      6.4.1. [Subfeatures to be tested](https://github.com/CankayaUniversity/ceng-407-408-2023-2024-Binel/wiki/Test-Plan&Results#subfeatures-to-be-tested)
+      6.4.2. [Test Cases](https://github.com/CankayaUniversity/ceng-407-408-2023-2024-Binel/wiki/Test-Plan&Results#test-cases)
+   6.5. [Profile Editing (PE)](https://github.com/CankayaUniversity/ceng-407-408-2023-2024-Binel/wiki/Test-Plan&Results#profile-editing-pe)
+      6.5.1. [Subfeatures to be tested](https://github.com/CankayaUniversity/ceng-407-408-2023-2024-Binel/wiki/Test-Plan&Results#subfeatures-to-be-tested)
+      6.5.2. [Test Cases](https://github.com/CankayaUniversity/ceng-407-408-2023-2024-Binel/wiki/Test-Plan&Results#test-cases)
+7. [Detailed Test Cases](https://github.com/CankayaUniversity/ceng-407-408-2023-2024-Binel/wiki/Test-Plan&Results#detailed-test-cases)
+   7.1. [LG.CP.01](https://github.com/CankayaUniversity/ceng-407-408-2023-2024-Binel/wiki/Test-Plan&Results#lgcp01)
+   7.2. [LG.IN.01](https://github.com/CankayaUniversity/ceng-407-408-2023-2024-Binel/wiki/Test-Plan&Results#lgin01)
+   7.3. [RG.01](https://github.com/CankayaUniversity/ceng-407-408-2023-2024-Binel/wiki/Test-Plan&Results#rg01)
+   7.4. [DT.DN.01](https://github.com/CankayaUniversity/ceng-407-408-2023-2024-Binel/wiki/Test-Plan&Results#dtdn01)
+   7.5. [DT.DN.02](https://github.com/CankayaUniversity/ceng-407-408-2023-2024-Binel/wiki/Test-Plan&Results#dtdn02)
+   7.6. [OP.VP.01](https://github.com/CankayaUniversity/ceng-407-408-2023-2024-Binel/wiki/Test-Plan&Results#opvp01)
+   7.7. [OP.UP.01](https://github.com/CankayaUniversity/ceng-407-408-2023-2024-Binel/wiki/Test-Plan&Results#opup01)
+   7.8. [PE.NSU.01](https://github.com/CankayaUniversity/ceng-407-408-2023-2024-Binel/wiki/Test-Plan&Results#pensu01)
+   7.9. [PE.EAU.01](https://github.com/CankayaUniversity/ceng-407-408-2023-2024-Binel/wiki/Test-Plan&Results#peeau01)
+   7.10. [PE.PIU.01](https://github.com/CankayaUniversity/ceng-407-408-2023-2024-Binel/wiki/Test-Plan&Results#pepiu01)
+   7.11. [FD.DP.01](https://github.com/CankayaUniversity/ceng-407-408-2023-2024-Binel/wiki/Test-Plan&Results#fddp01)
+   7.12. [FD.SB.01](https://github.com/CankayaUniversity/ceng-407-408-2023-2024-Binel/wiki/Test-Plan&Results#fdsb01)
+   7.13. [FD.NT.01](https://github.com/CankayaUniversity/ceng-407-408-2023-2024-Binel/wiki/Test-Plan&Results#fdnt01)
+8. [Test Results](https://github.com/CankayaUniversity/ceng-407-408-2023-2024-Binel/wiki/Test-Plan&Results#test-results)
+   8.1. [Individual Test Results for User Operations](https://github.com/CankayaUniversity/ceng-407-408-2023-2024-Binel/wiki/Test-Plan&Results#individual-test-results-for-user-operations)
+   8.2. [Summary of Test Results](https://github.com/CankayaUniversity/ceng-407-408-2023-2024-Binel/wiki/Test-Plan&Results#summary-of-test-results)
+
+
+# INTRODUCTION
+## Version Control
+## Overview
+## Scope
+## Terminology
+# FEATURES TO BE TESTED
+## Login (LG)
+## Register (RE)
+## Donate (DT)
+## Organization Profile (OP)
+## Profile Editing (PE)
+# FEATURES NOT TO BE TESTED
+# ITEM PASS/FAIL CRITERIA
+## Exit Criteria
+# REFERENCES
+# TEST DESIGN SPECIFICATIONS
+## Login (LG)
+### Subfeatures to be tested
+### Test Cases
+## Register (RG)
+## Donate (DT)
+### Subfeatures to be tested
+### Test Cases
+## Organization Profile (OP)
+### Subfeatures to be tested
+### Test Cases
+## Profile Editing (PE)
+### Subfeatures to be tested
+### Test Cases
+# Detailed Test Cases
+## LG.CP.01
+## LG.IN.01
+## RG.01
+## DT.DN.01
+## DT.DN.02
+## OP.VP.01
+## OP.UP.01
+## PE.NSU.01
+## PE.EAU.01
+## PE.PIU.01
+## FD.DP.01
+## FD.SB.01
+## FD.NT.01
+# Test Results
+## Individual Test Results for User Operations
+## Summary of Test Results
