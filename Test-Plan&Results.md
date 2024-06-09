@@ -1,9 +1,11 @@
 1. [INTRODUCTION](https://github.com/CankayaUniversity/ceng-407-408-2023-2024-Binel/wiki/Test-Plan&Results#introduction)
+
 1.1. [Overview](https://github.com/CankayaUniversity/ceng-407-408-2023-2024-Binel/wiki/Test-Plan&Results#overview)
 1.2. [Scope](https://github.com/CankayaUniversity/ceng-407-408-2023-2024-Binel/wiki/Test-Plan&Results#scope)
 1.3. [Terminology](https://github.com/CankayaUniversity/ceng-407-408-2023-2024-Binel/wiki/Test-Plan&Results#terminology)
 1.4. [Version Control](https://github.com/CankayaUniversity/ceng-407-408-2023-2024-Binel/wiki/Test-Plan&Results#version-control)
 2. [FEATURES TO BE TESTED](https://github.com/CankayaUniversity/ceng-407-408-2023-2024-Binel/wiki/Test-Plan&Results#features-to-be-tested)
+
 2.1. [Login (LG)](https://github.com/CankayaUniversity/ceng-407-408-2023-2024-Binel/wiki/Test-Plan&Results#login-lg)
 2.2. [Register (RE)](https://github.com/CankayaUniversity/ceng-407-408-2023-2024-Binel/wiki/Test-Plan&Results#register-re)
 2.3. [Donate (DT)](https://github.com/CankayaUniversity/ceng-407-408-2023-2024-Binel/wiki/Test-Plan&Results#donate-dt)
@@ -14,6 +16,7 @@
 4.1. [Exit Criteria](https://github.com/CankayaUniversity/ceng-407-408-2023-2024-Binel/wiki/Test-Plan&Results#exit-criteria)
 5. [REFERENCES](https://github.com/CankayaUniversity/ceng-407-408-2023-2024-Binel/wiki/Test-Plan&Results#references)
 6. [TEST DESIGN SPECIFICATIONS](https://github.com/CankayaUniversity/ceng-407-408-2023-2024-Binel/wiki/Test-Plan&Results#test-design-specifications)
+
 6.1. [Login (LG)](https://github.com/CankayaUniversity/ceng-407-408-2023-2024-Binel/wiki/Test-Plan&Results#login-lg)
 6.1.1. [Subfeatures to be tested](https://github.com/CankayaUniversity/ceng-407-408-2023-2024-Binel/wiki/Test-Plan&Results#subfeatures-to-be-tested)
 6.1.2. [Test Cases](https://github.com/CankayaUniversity/ceng-407-408-2023-2024-Binel/wiki/Test-Plan&Results#test-cases)
