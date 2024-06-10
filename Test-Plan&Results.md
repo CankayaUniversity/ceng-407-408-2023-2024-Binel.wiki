@@ -138,8 +138,13 @@
 ### Test Cases
 ## Profile Editing (PE)
 ### Subfeatures to be tested
-# Name and Surname Update (PE.NSU)
+### Name and Surname Update (PE.NSU)
 Users must initiate the update process by entering a valid name and surname. Additionally, the update process should be rejected when special field characters or numbers are entered in the name and surname.
+### Email Address Update (PE.EAU)
+Users must log in with a valid email format to update their email address. The e-mail address field cannot be left blank and the update must be rejected if an e-mail address belonging to another user is entered.
+### Phone Information Update(PE.PIU)
+The phone number is updated with the current number.
+
 
 ### Test Cases
 # Detailed Test Cases
