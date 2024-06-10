@@ -174,8 +174,17 @@ The phone number is updated with the current number.
 ![Ekran Görüntüsü (20)](https://github.com/CankayaUniversity/ceng-407-408-2023-2024-Binel/assets/124286974/c091e3fa-15e7-43ad-842e-d801a6988343)
 
 ## FD.DP.01
+![Ekran Görüntüsü (21)](https://github.com/CankayaUniversity/ceng-407-408-2023-2024-Binel/assets/124286974/b2ca10c1-55b3-42d0-85d1-c769d0b8b5e7)
+
 ## FD.SB.01
+![Ekran Görüntüsü (22)](https://github.com/CankayaUniversity/ceng-407-408-2023-2024-Binel/assets/124286974/0409bf0b-4716-4253-b2a9-b2f6ae5d07d7)
+
 ## FD.NT.01
+![Ekran Görüntüsü (23)](https://github.com/CankayaUniversity/ceng-407-408-2023-2024-Binel/assets/124286974/45be19ff-0658-4955-9004-3d4fbc198af5)
+
 # Test Results
 ## Individual Test Results for User Operations
+![Ekran Görüntüsü (24)](https://github.com/CankayaUniversity/ceng-407-408-2023-2024-Binel/assets/124286974/9e58f46a-3eda-43c0-903a-f17bdef0c63d)
+
 ## Summary of Test Results
+![Ekran Görüntüsü (25)](https://github.com/CankayaUniversity/ceng-407-408-2023-2024-Binel/assets/124286974/46c50e11-b1ef-4784-a1aa-62752deeb37a)
