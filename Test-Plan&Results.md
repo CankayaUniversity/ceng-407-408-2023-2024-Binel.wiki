@@ -104,6 +104,7 @@
 ## Donate (DT)
 ## Organization Profile (OP)
 ## Profile Editing (PE)
+* This feature allows users to edit their profile information, such as name, bio, and profile picture.
 # FEATURES NOT TO BE TESTED
 # ITEM PASS/FAIL CRITERIA
 ## Exit Criteria
