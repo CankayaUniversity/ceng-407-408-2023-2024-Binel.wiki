@@ -11,9 +11,9 @@
 2. [FEATURES TO BE TESTED](https://github.com/CankayaUniversity/ceng-407-408-2023-2024-Binel/wiki/Test-Plan&Results#features-to-be-tested)
 
    2.1. [Login (LG)](https://github.com/CankayaUniversity/ceng-407-408-2023-2024-Binel/wiki/Test-Plan&Results#login-lg)
-
+  # This feature allows users to enter their e-mail and password in order to access the binel application.
    2.2. [Register (RE)](https://github.com/CankayaUniversity/ceng-407-408-2023-2024-Binel/wiki/Test-Plan&Results#register-re)
-
+  # This feature allows users to create a new account on the binel application.Feed (FD). This feature displays content (posts, updates, etc.) from followed users and organizations on the main application screen.
    2.3. [Donate (DT)](https://github.com/CankayaUniversity/ceng-407-408-2023-2024-Binel/wiki/Test-Plan&Results#donate-dt)
 
    2.4. [Organization Profile (OP)](https://github.com/CankayaUniversity/ceng-407-408-2023-2024-Binel/wiki/Test-Plan&Results#organization-profile-op)
