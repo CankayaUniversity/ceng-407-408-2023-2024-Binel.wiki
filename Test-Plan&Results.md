@@ -113,17 +113,22 @@
 # Corporate (LG.CP)
 *  Corporate Accounts will be able to share donation posts and normal posts.
 *  More than one user can be assigned to an Institution.
+
 #  INVIDUAL (LG.IN)
 	
-*Individual Users will be able to donate.
+* Individual Users will be able to donate.
 * Will be able to see the Fundraising Campaigns of Institutions
-*They can register only with E-Mail and Password.
+* They can register only with E-Mail and Password.
 
 ### Subfeatures to be tested
 ### Test Cases
 ![image](https://github.com/CankayaUniversity/ceng-407-408-2023-2024-Binel/assets/147702095/09fbd4d8-aedc-41e2-9038-ffd406f72c4a)
 
 ## Register (RG)
+* In order to register to the system, it is necessary to have a correct e-mail address and a strong password.Users will register to the System via the same platform.It will then be separated by Managers into Corporate and Individual.
+
+![image](https://github.com/CankayaUniversity/ceng-407-408-2023-2024-Binel/assets/147702095/49701ac7-2e55-4b4a-a08a-ab03686d9fc2)
+
 ## Donate (DT)
 ### Subfeatures to be tested
 ### Test Cases
@@ -135,8 +140,14 @@
 ### Test Cases
 # Detailed Test Cases
 ## LG.CP.01
+![image](https://github.com/CankayaUniversity/ceng-407-408-2023-2024-Binel/assets/147702095/e0303be3-34c5-49af-811f-03c96a5523a3)
+
 ## LG.IN.01
+![image](https://github.com/CankayaUniversity/ceng-407-408-2023-2024-Binel/assets/147702095/8527dec7-3c74-49c2-848e-7fa9a56692b7)
+
 ## RG.01
+![image](https://github.com/CankayaUniversity/ceng-407-408-2023-2024-Binel/assets/147702095/ba0143bf-1012-47c7-ae95-7612ec099007)
+
 ## DT.DN.01
 ## DT.DN.02
 ## OP.VP.01
