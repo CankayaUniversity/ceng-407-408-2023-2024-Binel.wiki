@@ -138,7 +138,9 @@
 ### Test Cases
 ## Profile Editing (PE)
 ### Subfeatures to be tested
-* View Profile (OP.VP)
+# Name and Surname Update (PE.NSU)
+Users must initiate the update process by entering a valid name and surname. Additionally, the update process should be rejected when special field characters or numbers are entered in the name and surname.
+
 ### Test Cases
 # Detailed Test Cases
 ## LG.CP.01
