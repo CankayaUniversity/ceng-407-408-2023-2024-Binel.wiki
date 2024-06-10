@@ -147,7 +147,8 @@ The phone number is updated with the current number.
 
 
 ### Test Cases
-![Ekran Görüntüsü (16)](https://github.com/CankayaUniversity/ceng-407-408-2023-2024-Binel/assets/124286974/9b2549b7-e41c-4308-ae46-b1376d4f5a3e)
+![Ekran Görüntüsü (17)](https://github.com/CankayaUniversity/ceng-407-408-2023-2024-Binel/assets/124286974/0c519215-075f-402a-bcf7-168f07f7d51a)
+
 
 # Detailed Test Cases
 ## LG.CP.01
