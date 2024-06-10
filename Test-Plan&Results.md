@@ -165,8 +165,14 @@ The phone number is updated with the current number.
 ## OP.VP.01
 ## OP.UP.01
 ## PE.NSU.01
+![Ekran Görüntüsü (18)](https://github.com/CankayaUniversity/ceng-407-408-2023-2024-Binel/assets/124286974/25e6e329-20d3-4fd9-a760-4ee1e992395f)
+
 ## PE.EAU.01
+![Ekran Görüntüsü (19)](https://github.com/CankayaUniversity/ceng-407-408-2023-2024-Binel/assets/124286974/eb6926b2-d899-4e50-a912-23f2145eadfd)
+
 ## PE.PIU.01
+![Ekran Görüntüsü (20)](https://github.com/CankayaUniversity/ceng-407-408-2023-2024-Binel/assets/124286974/c091e3fa-15e7-43ad-842e-d801a6988343)
+
 ## FD.DP.01
 ## FD.SB.01
 ## FD.NT.01
