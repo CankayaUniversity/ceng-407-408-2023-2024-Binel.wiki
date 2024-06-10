@@ -110,11 +110,11 @@
 # REFERENCES
 # TEST DESIGN SPECIFICATIONS
 ## Login (LG)
-# Corporate (LG.CP)
+#  Corporate (LG.CP)
 *  Corporate Accounts will be able to share donation posts and normal posts.
 *  More than one user can be assigned to an Institution.
 
-#  INVIDUAL (LG.IN)
+#  Invıdıual(LG.IN)
 	
 * Individual Users will be able to donate.
 * Will be able to see the Fundraising Campaigns of Institutions
