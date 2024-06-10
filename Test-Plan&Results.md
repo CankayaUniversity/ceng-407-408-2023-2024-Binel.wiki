@@ -99,6 +99,7 @@
 # FEATURES TO BE TESTED
 ## Login (LG)
 ## Register (RE)
+This feature allows users to create a new account on the binel application.Feed (FD). This feature displays content (posts, updates, etc.) from followed users and organizations on the main application screen.
 ## Donate (DT)
 ## Organization Profile (OP)
 ## Profile Editing (PE)
