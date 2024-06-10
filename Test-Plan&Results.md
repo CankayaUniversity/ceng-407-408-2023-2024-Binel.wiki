@@ -110,8 +110,19 @@
 # REFERENCES
 # TEST DESIGN SPECIFICATIONS
 ## Login (LG)
+# Corporate (LG.CP)
+*  Corporate Accounts will be able to share donation posts and normal posts.
+*  More than one user can be assigned to an Institution.
+#  INVIDUAL (LG.IN)
+	
+*Individual Users will be able to donate.
+* Will be able to see the Fundraising Campaigns of Institutions
+*They can register only with E-Mail and Password.
+
 ### Subfeatures to be tested
 ### Test Cases
+![image](https://github.com/CankayaUniversity/ceng-407-408-2023-2024-Binel/assets/147702095/09fbd4d8-aedc-41e2-9038-ffd406f72c4a)
+
 ## Register (RG)
 ## Donate (DT)
 ### Subfeatures to be tested
