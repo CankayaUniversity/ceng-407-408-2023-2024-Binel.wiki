@@ -116,8 +116,18 @@ This feature displays information about an organization, including its mission, 
 ## Profile Editing (PE)
 * This feature allows users to edit their profile information, such as name, bio, and profile picture.
 # FEATURES NOT TO BE TESTED
+* Features under development or not yet implemented.
+* Third-party integrations that are already tested by the provider.
+* Security vulnerabilities (requires specialized security testing).
+
 # ITEM PASS/FAIL CRITERIA
+A test case passes if the actual result matches the expected result. A test case fails if the actual result deviates from the expected result or if the functionality behaves unexpectedly.
 ## Exit Criteria
+Describe under what conditions the testing of the product is considered successful.  Some examples are:
+* 100% of the test cases are executed
+* 95% of the test cases passed
+* All High and Medium Priority test cases passed
+
 # REFERENCES
 # TEST DESIGN SPECIFICATIONS
 ## Login (LG)
