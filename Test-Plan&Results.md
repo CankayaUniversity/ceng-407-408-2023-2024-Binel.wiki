@@ -132,10 +132,18 @@
 
 ## Donate (DT)
 ### Subfeatures to be tested
+This subfeature covers the process of donating money to an organization through the application.
 ### Test Cases
+![Ekran görüntüsü 2024-06-11 190544](https://github.com/CankayaUniversity/ceng-407-408-2023-2024-Binel/assets/74598689/c7ca222a-a7ca-4346-976e-cef30d75a668)
 ## Organization Profile (OP)
 ### Subfeatures to be tested
+### View Profile (OP.VP)
+This subfeature allows users to view the profile of an organization, including its mission, projects, and donation options.
+### Update Profile (OP.UP)
+This subfeature allows admin users to update the profile information of their organization.
 ### Test Cases
+![Ekran görüntüsü 2024-06-11 190705](https://github.com/CankayaUniversity/ceng-407-408-2023-2024-Binel/assets/74598689/c6e44f5d-ab9b-4a20-a92d-0b7db1445e2b)
+
 ## Profile Editing (PE)
 ### Subfeatures to be tested
 ### Name and Surname Update (PE.NSU)
