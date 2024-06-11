@@ -161,9 +161,17 @@ The phone number is updated with the current number.
 ![image](https://github.com/CankayaUniversity/ceng-407-408-2023-2024-Binel/assets/147702095/ba0143bf-1012-47c7-ae95-7612ec099007)
 
 ## DT.DN.01
+![Ekran görüntüsü 2024-06-11 190332](https://github.com/CankayaUniversity/ceng-407-408-2023-2024-Binel/assets/74598689/b4d282ec-90ce-42b7-9b3a-028e9145b812)
+
 ## DT.DN.02
+![Ekran görüntüsü 2024-06-11 190345](https://github.com/CankayaUniversity/ceng-407-408-2023-2024-Binel/assets/74598689/d58bb7a4-91ec-4aec-be69-67a7715c68e2)
+
 ## OP.VP.01
+![Ekran görüntüsü 2024-06-11 190239](https://github.com/CankayaUniversity/ceng-407-408-2023-2024-Binel/assets/74598689/db67faf2-5be9-4ea7-9692-5f653b85616e)
+
 ## OP.UP.01
+![Ekran görüntüsü 2024-06-11 190309](https://github.com/CankayaUniversity/ceng-407-408-2023-2024-Binel/assets/74598689/9b78fc3e-819b-4a44-b97c-114a9ba86592)
+
 ## PE.NSU.01
 ![Ekran Görüntüsü (18)](https://github.com/CankayaUniversity/ceng-407-408-2023-2024-Binel/assets/124286974/25e6e329-20d3-4fd9-a760-4ee1e992395f)
 
