@@ -98,15 +98,21 @@
 # INTRODUCTION
 ## Version Control
 ## Overview
+This document describes the test plan, test design specifications, and test cases for a social media application.  The functionalities to be tested include Login, Register, Feed, Donate, Organization Profile, and Profile Editing.
 ## Scope
+This document defines the scope of testing for the social media application. It outlines the features to be tested, the pass/fail criteria, and the detailed test cases.
 ## Terminology
+![Ekran görüntüsü 2024-06-11 190820](https://github.com/CankayaUniversity/ceng-407-408-2023-2024-Binel/assets/74598689/cd4b8659-50e8-437a-a83d-e4099cee5d0e)
 # FEATURES TO BE TESTED
+This section lists and gives a brief description of all the major features to be tested.  For each major feature there will be a Test Design Specification added at the end of this document.
 ## Login (LG)
 * This feature allows users to enter their e-mail and password in order to access the binel application.
 ## Register (RE)
 * This feature allows users to create a new account on the binel application.Feed (FD). This feature displays content (posts, updates, etc.) from followed users and organizations on the main application screen.
 ## Donate (DT)
+This feature allows users to donate money to organizations through the social media application.
 ## Organization Profile (OP)
+This feature displays information about an organization, including its mission, projects, and donation options.
 ## Profile Editing (PE)
 * This feature allows users to edit their profile information, such as name, bio, and profile picture.
 # FEATURES NOT TO BE TESTED
