@@ -1,31 +1,40 @@
 1. [INTRODUCTION](https://github.com/CankayaUniversity/ceng-407-408-2023-2024-Binel/wiki/Test-Plan&Results#introduction)
 
    1.1. [Overview](https://github.com/CankayaUniversity/ceng-407-408-2023-2024-Binel/wiki/Test-Plan&Results#overview)
-
+This document describes the test plan, test design specifications, and test cases for a social media application.  The functionalities to be tested include Login, Register, Feed, Donate, Organization Profile, and Profile Editing.
    1.2. [Scope](https://github.com/CankayaUniversity/ceng-407-408-2023-2024-Binel/wiki/Test-Plan&Results#scope)
+This document defines the scope of testing for the social media application. It outlines the features to be tested, the pass/fail criteria, and the detailed test cases.
 
    1.3. [Terminology](https://github.com/CankayaUniversity/ceng-407-408-2023-2024-Binel/wiki/Test-Plan&Results#terminology)
+![Ekran görüntüsü 2024-06-11 190820](https://github.com/CankayaUniversity/ceng-407-408-2023-2024-Binel/assets/74598689/cd4b8659-50e8-437a-a83d-e4099cee5d0e)
 
    1.4. [Version Control](https://github.com/CankayaUniversity/ceng-407-408-2023-2024-Binel/wiki/Test-Plan&Results#version-control)
 
 2. [FEATURES TO BE TESTED](https://github.com/CankayaUniversity/ceng-407-408-2023-2024-Binel/wiki/Test-Plan&Results#features-to-be-tested)
-
+This section lists and gives a brief description of all the major features to be tested.  For each major feature there will be a Test Design Specification added at the end of this document.
    2.1. [Login (LG)](https://github.com/CankayaUniversity/ceng-407-408-2023-2024-Binel/wiki/Test-Plan&Results#login-lg)
+This feature allows users to enter their e-mail and password in order to access the binel application.
 
    2.2. [Register (RE)](https://github.com/CankayaUniversity/ceng-407-408-2023-2024-Binel/wiki/Test-Plan&Results#register-re)
- 
+ This feature allows users to create a new account on the binel application. Feed (FD). This feature displays content (posts, updates, etc.) from followed users and organizations on the main application screen.
    2.3. [Donate (DT)](https://github.com/CankayaUniversity/ceng-407-408-2023-2024-Binel/wiki/Test-Plan&Results#donate-dt)
-
+This feature allows users to donate money to organizations through the social media application.
    2.4. [Organization Profile (OP)](https://github.com/CankayaUniversity/ceng-407-408-2023-2024-Binel/wiki/Test-Plan&Results#organization-profile-op)
-
+This feature displays information about an organization, including its mission, projects, and donation options.
    2.5. [Profile Editing (PE)](https://github.com/CankayaUniversity/ceng-407-408-2023-2024-Binel/wiki/Test-Plan&Results#profile-editing-pe)
-
+This feature allows users to edit their profile information, such as name, bio, and profile picture.
 3. [FEATURES NOT TO BE TESTED](https://github.com/CankayaUniversity/ceng-407-408-2023-2024-Binel/wiki/Test-Plan&Results#features-not-to-be-tested)
+* Features under development or not yet implemented.
+* Third-party integrations that are already tested by the provider.
+* Security vulnerabilities (requires specialized security testing).
 
 4. [ITEM PASS/FAIL CRITERIA](https://github.com/CankayaUniversity/ceng-407-408-2023-2024-Binel/wiki/Test-Plan&Results#item-passfail-criteria)
-
+A test case passes if the actual result matches the expected result. A test case fails if the actual result deviates from the expected result or if the functionality behaves unexpectedly.
    4.1. [Exit Criteria](https://github.com/CankayaUniversity/ceng-407-408-2023-2024-Binel/wiki/Test-Plan&Results#exit-criteria)
-
+Describe under what conditions the testing of the product is considered successful.  Some examples are:
+* 100% of the test cases are executed
+* 95% of the test cases passed
+* All High and Medium Priority test cases passed
 5. [REFERENCES](https://github.com/CankayaUniversity/ceng-407-408-2023-2024-Binel/wiki/Test-Plan&Results#references)
 
 6. [TEST DESIGN SPECIFICATIONS](https://github.com/CankayaUniversity/ceng-407-408-2023-2024-Binel/wiki/Test-Plan&Results#test-design-specifications)
