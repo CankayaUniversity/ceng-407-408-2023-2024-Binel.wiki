@@ -24,3 +24,4 @@ Welcome to the ceng-407-408-2023-2024-Binel wiki!
 
 * [Project Report 408](https://github.com/user-attachments/files/15794368/CENG-408.Project.Report.pdf)
 
+* [Project Video](https://youtu.be/F8wTw06SZFo)
